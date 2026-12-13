@@ -1,24 +1,32 @@
 import concurrent.futures
+from datetime import datetime
 import re
 import time
 import requests
 
-# 1. Источники (локальные файлы репозитория + полные ссылки на внешние агрегаторы)
+# 1. Источники (локальные файлы репозитория + полные рабочие ссылки)
+BASE_IO = "https://iptv-org." + "github.io/iptv"
+BASE_RAW = "https://raw." + "githubusercontent.com"
+
 SOURCES = [
-    # Ваши локальные файлы из репозитория
     "261212_1165_Full",
     "3453_filtered_playlist.m3u",
     "2965_filtered_playlist.m3u",
     "1102_filtered_playlist.m3u",
-    # Внешние открытые плейлисты (полные рабочие адреса)
-    "https://github.io",
-    "https://github.io",
-    "https://github.io",
-    "https://githubusercontent.com",
-    "https://githubusercontent.com",
+    f"{BASE_IO}/index.m3u",
+    f"{BASE_IO}/languages/rus.m3u",
+    f"{BASE_IO}/languages/ukr.m3u",
+    f"{BASE_IO}/categories/documentary.m3u",
+    f"{BASE_RAW}/Free-TV/IPTV/master/playlist.m3u8",
 ]
 
-# 2. Правила категоризации: {Название папки в плеере: [ключевые слова]}
+# 2. Ссылки на EPG (телепрограмму) для заголовка #EXTM3U
+EPG_URLS = ",".join([
+    "https://iptvx." + "one/epg/epg.xml.gz",
+    "https://epg." + "one/epg2.xml.gz",
+])
+
+# 3. Категории и ключевые слова
 CATEGORIES = {
     "Viasat и Viju": [
         "viasat",
@@ -62,18 +70,24 @@ CATEGORIES = {
         "киносемья",
         "киносвидание",
         "мужское кино",
-        "amedia",
-        "antenna"
     ],
 }
 
 OUTPUT_FILE = "my_channels.m3u"
+LOG_FILE = "update.log"
 TIMEOUT = 4
 MAX_WORKERS = 25
 
+log_lines = []
+
+
+def log(msg):
+    """Выводит сообщение в консоль Actions и сохраняет в список для файла update.log."""
+    print(msg)
+    log_lines.append(msg)
+
 
 def detect_category(channel_name_lower):
-    """Определяет категорию канала по списку ключевых слов."""
     for category_name, keywords in CATEGORIES.items():
         if any(kw in channel_name_lower for kw in keywords):
             return category_name
@@ -81,12 +95,10 @@ def detect_category(channel_name_lower):
 
 
 def set_group_title(extinf_line, group_name):
-    """Заменяет существующий group-title или добавляет новый в строку #EXTINF."""
-    # Удаляем старый атрибут group-title="..." если он есть
+    """Меняет только group-title, сохраняя tvg-id, tvg-logo и остальные теги для EPG."""
     cleaned = re.sub(
         r'\s*group-title="[^"]*"', "", extinf_line, flags=re.IGNORECASE
     )
-    # Вставляем новый group-title сразу после #EXTINF:-1 (или #EXTINF:0)
     if "," in cleaned:
         meta_part, title_part = cleaned.split(",", 1)
         return f'{meta_part} group-title="{group_name}",{title_part}'
@@ -94,7 +106,6 @@ def set_group_title(extinf_line, group_name):
 
 
 def normalize_name(extinf_line):
-    """Очищает название канала для поиска дубликатов."""
     raw_name = extinf_line.split(",")[-1].strip().lower()
     clean_name = re.sub(
         r"\b(hd|fhd|uhd|4k|sd|ru|ua|by|kz|orig|original|hq|\+1|\+2|\+3|\+4|\+7)\b",
@@ -110,7 +121,7 @@ def parse_playlists(sources):
     seen_urls = set()
 
     for src in sources:
-        print(f"Чтение источника: {src}")
+        log(f"Чтение источника: {src}")
         content = ""
         try:
             if src.startswith("http"):
@@ -121,14 +132,13 @@ def parse_playlists(sources):
                 with open(src, "r", encoding="utf-8", errors="ignore") as f:
                     content = f.read()
         except Exception as e:
-            print(f"  [!] Пропуск источника {src}: {e}")
+            log(f"  [!] Пропуск источника {src}: {e}")
             continue
 
         lines = content.splitlines()
         for i in range(len(lines)):
             line = lines[i].strip()
             if line.startswith("#EXTINF:"):
-                # Проверяем совпадение только по названию канала (после последней запятой)
                 channel_title = line.split(",")[-1].lower()
                 category = detect_category(channel_title)
 
@@ -164,8 +174,11 @@ def check_stream_speed(item):
 
 
 def main():
+    log(
+        f"=== Запуск обновления: {datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S')} UTC ==="
+    )
     candidates = parse_playlists(SOURCES)
-    print(f"Найдено кандидатов: {len(candidates)}")
+    log(f"Найдено кандидатов: {len(candidates)}")
 
     best_channels = {}
 
@@ -189,24 +202,27 @@ def main():
                             category,
                         )
 
-    # Сортируем сначала по названию категории, затем по названию канала
     sorted_channels = sorted(
         best_channels.values(),
         key=lambda x: (x[3], x[0].split(",")[-1].strip()),
     )
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n")
+        # Записываем заголовок с привязанной телепрограммой (EPG)
+        f.write(f'#EXTM3U url-tvg="{EPG_URLS}" tvg-shift=0\n')
         for extinf, stream_url, speed, category in sorted_channels:
             f.write(f"{extinf}\n{stream_url}\n")
-            print(
+            log(
                 f"[OK | {speed:.2f}с] [{category}] {extinf.split(',')[-1].strip()}"
             )
 
-    print(
-        f"\nГотово! Сохранено уникальных рабочих каналов: {len(sorted_channels)}"
-    )
+    log(f"\nГотово! Сохранено уникальных рабочих каналов: {len(sorted_channels)}")
+
+    # Сохраняем лог в файл репозитория
+    with open(LOG_FILE, "w", encoding="utf-8") as lf:
+        lf.write("\n".join(log_lines))
 
 
 if __name__ == "__main__":
     main()
+
