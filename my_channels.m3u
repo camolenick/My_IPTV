@@ -1,45 +1,225 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AMEDIA Hit HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Hit%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8159/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7", AMEDIA Hit HD
-https://live.uspeh.my/8159/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="AMEDIA Premium HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Premium%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8215/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7", AMEDIA Premium HD
-https://live.uspeh.my/8215/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",TV1000
-https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",TV1000 Action
+#EXTINF:-1 group-title="Viasat и Viju",TV 1000
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 group-title="Viasat и Viju",TV 1000 Kino
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:-1 group-title="Viasat и Viju",TV1000 Action
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",TV1000 кино
+#EXTINF:-1 group-title="Viasat и Viju",TV1000 кино
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",Viasat Explore
+#EXTINF:-1 group-title="Viasat и Viju",VIP Megahit HD
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:-1 group-title="Viasat и Viju",Viasat Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",Viasat History
+#EXTINF:-1 group-title="Viasat и Viju",Viasat History
 https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
-#EXTINF:-1 group-title="Оргтехсервис 🎯VPN",Viasat Nature
+#EXTINF:-1 group-title="Viasat и Viju",Viasat Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
-#EXTINF:-1 group-title="ТЕСТ-04-11",amedia1
-http://85.117.61.84/amedia1/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-04-11",amedia2
-http://85.117.61.84/amedia2/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",viju TV1000 action
+#EXTINF:-1 group-title="Viasat и Viju",Vip Comedy
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1 group-title="Viasat и Viju",Vip Premiere
+https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 group-title="Viasat и Viju",viju History
+http://176.113.48.221:8986/40
+#EXTINF:-1 group-title="Viasat и Viju",viju NATURE
+http://176.113.48.221:8986/59
+#EXTINF:-1 group-title="Viasat и Viju",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
-#EXTINF:-1 tvg-id="viju TV1000 новелла HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0.png" catchup-days="0", viju TV1000 новелла HD
-https://live.uspeh.my/8973/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="viju TV1000 русское HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8050/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7", viju TV1000 русское HD
+#EXTINF:-1 tvg-id="viju TV1000 новелла HD"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0.png" catchup-days="0" group-title="Viasat и Viju", viju TV1000 новелла HD
+https://live.uspeh.my/8973/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="viju TV1000 русское HD"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8050/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Viasat и Viju", viju TV1000 русское HD
 https://live.uspeh.my/8050/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 group-title="KINO+📺",viju+ Comedy HD
-http://185.46.16.239:8000/VIP_Comedy
-#EXTINF:-1 group-title="KINO+📺",viju+ Megahit HD
-http://185.46.16.239:8000/VIP_Megahit
-#EXTINF:-1 group-title="Инт-тв (VPN)",viju+ Planet
-http://176.113.48.221:8986/98
-#EXTINF:-1 group-title="Инт-тв (VPN)",viju+ Planet HD р
+#EXTINF:-1 tvg-id="viju+ Comedy HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Comedy%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8108/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" group-title="Viasat и Viju", viju+ Comedy HD
+https://live.uspeh.my/8108/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="viju+ Megahit HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Megahit%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8109/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Viasat и Viju", viju+ Megahit HD
+https://live.uspeh.my/8109/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 group-title="Viasat и Viju",viju+ Planet HD
+http://176.113.48.221:8986/116
+#EXTINF:-1 group-title="Viasat и Viju",viju+ Planet HD р
 http://176.113.48.221:8986/31
-#EXTINF:-1 group-title="KINO+📺",viju+ Premiere HD
-http://185.46.16.239:8000/VIP_Premiere
-#EXTINF:-1 tvg-id="viju+ Serial HD" group-title="Киноканалы-test"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Serial%20HD%20orig.png" catchup-days="0", viju+ Serial HD
+#EXTINF:-1 tvg-id="viju+ Premiere HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Premiere%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8119/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Viasat и Viju", viju+ Premiere HD
+https://live.uspeh.my/8119/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="viju+ Serial HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Serial%20HD%20orig.png" catchup-days="0" group-title="Viasat и Viju", viju+ Serial HD
 https://live.uspeh.my/9222/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 group-title="ТЕСТ-04-11",vijuTV1000
+#EXTINF:-1 group-title="Viasat и Viju",vijuTV1000
 http://85.117.37.43/vijuTV1000/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-04-11",vijuhistory
-http://85.117.37.43/vijuhistory/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-04-11",vijunature
-http://85.117.37.43/vijunature/index.m3u8
+#EXTINF:-1 tvg-id="AMEDIA Premium HD"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Premium%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8215/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" group-title="Кино и сериалы", AMEDIA Premium HD
+https://live.uspeh.my/8215/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="AntennaAziatskieBoeviki.ru" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="Кино и сериалы",ANTENNA Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAziatskieUzhasy.ru" tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="Кино и сериалы",ANTENNA Азиатские ужасы
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAmoral.ru" tvg-name="ANTENNA Аморал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="Кино и сериалы",ANTENNA Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAnime.ru" tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="Кино и сериалы",ANTENNA Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAction.ru" tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="Кино и сериалы",ANTENNA Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-name="ANTENNA Боевые искусства" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="Кино и сериалы",ANTENNA Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWWII.ru" tvg-name="ANTENNA Великая Отечественная" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png" group-title="Кино и сериалы",ANTENNA Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWesterns.ru" tvg-name="ANTENNA Вестерны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="Кино и сериалы",ANTENNA Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWar.ru" tvg-name="ANTENNA Военные" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="Кино и сериалы",ANTENNA Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="AntennaVostochnayaEvropa.ru" tvg-name="ANTENNA Восточная Европа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png" group-title="Кино и сериалы",ANTENNA Восточная Европа
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1 tvg-id="AntennaVyzhivanie.ru" tvg-name="ANTENNA Выживание" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" group-title="Кино и сериалы",ANTENNA Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTopRated.ru" tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="Кино и сериалы",ANTENNA Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-id="AntennaGollivudKlassika.ru" tvg-name="ANTENNA Голливудская классика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="Кино и сериалы",ANTENNA Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaDetective.ru" tvg-name="ANTENNA Детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="Кино и сериалы",ANTENNA Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKids.ru" tvg-name="ANTENNA Детское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="Кино и сериалы",ANTENNA Детское кино
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFamily.ru" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="Кино и сериалы",ANTENNA Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaZhenskoe.ru" tvg-name="ANTENNA Женское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" group-title="Кино и сериалы",ANTENNA Женское кино
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaIndianCinema.ru" tvg-name="ANTENNA Индийское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" group-title="Кино и сериалы",ANTENNA Индийское кино
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKanadaAvstraliya.ru" tvg-name="ANTENNA Канада и Австралия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" group-title="Кино и сериалы",ANTENNA Канада и Австралия
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 tvg-id="Antenna2000s.ru" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="Кино и сериалы",ANTENNA Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="Antenna70S.ru" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="Кино и сериалы",ANTENNA Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="Antenna80s.ru" tvg-name="ANTENNA Кино 80-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="Кино и сериалы",ANTENNA Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKitay.ru" tvg-name="ANTENNA Китай и Гонконг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="Кино и сериалы",ANTENNA Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="AntennaComedy.ru" tvg-name="ANTENNA Комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="Кино и сериалы",ANTENNA Комедии
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHorrorComedy.ru" tvg-name="ANTENNA Комедии ужасов" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="Кино и сериалы",ANTENNA Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKomediiBoeviki.ru" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="Кино и сериалы",ANTENNA Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKoreanCinema.ru" tvg-name="ANTENNA Корейское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="Кино и сериалы",ANTENNA Корейское кино
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCrime.ru" tvg-name="ANTENNA Криминал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="Кино и сериалы",ANTENNA Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCrimeComedy.ru" tvg-name="ANTENNA Криминальные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" group-title="Кино и сериалы",ANTENNA Криминальные комедии
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMafia.ru" tvg-name="ANTENNA Мафия и гангстеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="Кино и сериалы",ANTENNA Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRomance.ru" tvg-name="ANTENNA Мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" group-title="Кино и сериалы",ANTENNA Мелодрамы
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMystic.ru" tvg-name="ANTENNA Мистика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" group-title="Кино и сериалы",ANTENNA Мистика
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMonstry.ru" tvg-name="ANTENNA Монстры и зомби" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="Кино и сериалы",ANTENNA Монстры и зомби
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCartoons.ru" tvg-name="ANTENNA Мультфильмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="Кино и сериалы",ANTENNA Мультфильмы
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMyuzikly.ru" tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="Кино и сериалы",ANTENNA Мюзиклы
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNemeckoe.ru" tvg-name="ANTENNA Немецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="Кино и сериалы",ANTENNA Немецкое кино
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNewReleases.ru" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="Кино и сериалы",ANTENNA Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNewYear.ru" tvg-name="ANTENNA Новогоднее кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" group-title="Кино и сериалы",ANTENNA Новогоднее кино
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNoir.ru" tvg-name="ANTENNA Нуар" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="Кино и сериалы",ANTENNA Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHeist.ru" tvg-name="ANTENNA Ограбления" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png" group-title="Кино и сериалы",ANTENNA Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTrueStories.ru" tvg-name="ANTENNA По реальным событиям" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" group-title="Кино и сериалы",ANTENNA По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaPodrostki.ru" tvg-name="ANTENNA Подростковое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png" group-title="Кино и сериалы",ANTENNA Подростковое кино
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAdventure.ru" tvg-name="ANTENNA Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="Кино и сериалы",ANTENNA Приключения
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaProZhivotnyh.ru" tvg-name="ANTENNA Про животных" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" group-title="Кино и сериалы",ANTENNA Про животных
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 tvg-id="AntennaPsychoThriller.ru" tvg-name="ANTENNA Психологические триллеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" group-title="Кино и сериалы",ANTENNA Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRetro.ru" tvg-name="ANTENNA Ретро" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png" group-title="Кино и сериалы",ANTENNA Ретро
+https://live.antenna-tv.com/retro-kino/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRetroFantastika.ru" tvg-name="ANTENNA Ретро-фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png" group-title="Кино и сериалы",ANTENNA Ретро-фантастика
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRomcom.ru" tvg-name="ANTENNA Романтические комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png" group-title="Кино и сериалы",ANTENNA Романтические комедии
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRusskieKomedii.ru" tvg-name="ANTENNA Российские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" group-title="Кино и сериалы",ANTENNA Российские комедии
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRussianCinema.ru" tvg-name="ANTENNA Российское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" group-title="Кино и сериалы",ANTENNA Российское кино
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFamilyComedy.ru" tvg-name="ANTENNA Семейные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png" group-title="Кино и сериалы",ANTENNA Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFairyTales.ru" tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="Кино и сериалы",ANTENNA Сказки
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSkandinavskoe.ru" tvg-name="ANTENNA Скандинавское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png" group-title="Кино и сериалы",ANTENNA Скандинавское кино
+https://live.antenna-tv.com/skandinavskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovetskieDetektivy.ru" tvg-name="ANTENNA Советские детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png" group-title="Кино и сериалы",ANTENNA Советские детективы
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovietComedy.ru" tvg-name="ANTENNA Советские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" group-title="Кино и сериалы",ANTENNA Советские комедии
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovietCinema.ru" tvg-name="ANTENNA Советское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" group-title="Кино и сериалы",ANTENNA Советское кино
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSuperheroes.ru" tvg-name="ANTENNA Супергерои" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" group-title="Кино и сериалы",ANTENNA Супергерои
+https://live.antenna-tv.com/supergeroi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTureckoe.ru" tvg-name="ANTENNA Турецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png" group-title="Кино и сериалы",ANTENNA Турецкое кино
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTyurma.ru" tvg-name="ANTENNA Тюрьма и побег" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png" group-title="Кино и сериалы",ANTENNA Тюрьма и побег
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHorror.ru" tvg-name="ANTENNA Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="Кино и сериалы",ANTENNA Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaDisaster.ru" tvg-name="ANTENNA Фильмы-катастрофы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="Кино и сериалы",ANTENNA Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFantasy.ru" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="Кино и сериалы",ANTENNA Фэнтези
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSpy.ru" tvg-name="ANTENNA Шпионское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png" group-title="Кино и сериалы",ANTENNA Шпионское кино
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEkranizacii.ru" tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="Кино и сериалы",ANTENNA Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEpos.ru" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="Кино и сериалы",ANTENNA Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="AntennaYaponskoe.ru" tvg-name="ANTENNA Японское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" group-title="Кино и сериалы",ANTENNA Японское кино
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Amedia Hit
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",amedia1
+http://85.117.61.84/amedia1/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",amedia2
+http://85.117.61.84/amedia2/index.m3u8
+#EXTINF:-1 tvg-id="КИНОПРЕМЬЕРА"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%D0%B0%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8199/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" group-title="Кино и сериалы", КИНОПРЕМЬЕРА
+https://live.uspeh.my/8199/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="КИНОСЕМЬЯ"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B5%D0%BC%D1%8C%D1%8F%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8047/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" group-title="Кино и сериалы", КИНОСЕМЬЯ
+https://live.uspeh.my/8047/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 group-title="Кино и сериалы",КиноХит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Киносвидание
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+#EXTINF:-1 group-title="Кино и сериалы",Мужское кино
+http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+#EXTINF:-1 tvg-id="AntennaHistory.ru" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="Познавательные и наука",ANTENNA История
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSpace.ru" tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="Познавательные и наука",ANTENNA Космос и будущее
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1 tvg-id="BCU History HD"  tvg-logo="https://icon.uspeh.my/icon/BCU%20History%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8881/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Познавательные и наука", BCU History HD
+https://live.uspeh.my/8881/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Космос HD"  tvg-logo="https://icon.uspeh.my/icon/kernel_kosmoc.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9064/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3" group-title="Познавательные и наука", Kernel TV Космос HD
+https://live.uspeh.my/9064/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-logo="https://1rus.ru/content/jb/1e/451452145_JPG_720x406.webp" group-title="Познавательные и наука",Американская история ужасов (2011)
+https://s5.mvzd.ru/content/05/38/Amerikanskaya_istoriya_uzhasov_1_sezon_01_seriya_iz_12_2011_x264_WEB-D_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://1rus.ru/content/4c/c0/4cc0ace8394600570953a19ed50a7ea6_720x406.webp" group-title="Познавательные и наука",Бронкская история (1993)
+https://s4.mvzd.ru/content/ab/ro/A_Bronx_Tale_1993_h264_BDRip_1080p_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://1rus.ru/content/15/21/152122152_JPG_720x406.webp" group-title="Познавательные и наука",Гора Преображения – история о Святом Савве (2016)
+https://s4.mvzd.ru/content/go/ra/Gora_so_zvukom_2_1080p.m3u8
+#EXTINF:-1 group-title="Познавательные и наука",Живая планета
+http://185.46.16.239:8000/Zhivaya_Planeta
+#EXTINF:-1 tvg-logo="https://1rus.ru/content/47/85/47852145_JPG_720x406.webp" group-title="Познавательные и наука",Загадочная история Бенджамина Баттона (2008)
+https://s4.mvzd.ru/content/za/ga/Zagadochnaya_istoriya_Bendzhamina_Battona_2008_BDRip_1080p_HEVC_10_bit_1080p.m3u8
+#EXTINF:-1 group-title="Познавательные и наука",Затерянные в космосе (1998)
+https://s3.mvzd.ru/content/za/te/Zaterjannye_v_kosmose_1998_XviD_DVDRip_kinozal_tv_1080p.m3u8
+#EXTINF:-1 group-title="Познавательные и наука",Моя Планета
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:-1 group-title="Познавательные и наука",Наука
+http://178.134.1.158:8081/nauka/index.m3u8
+#EXTINF:-1 group-title="Познавательные и наука",Наука 2.0
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 group-title="Познавательные и наука",Тихоокеанский рубеж (2013)
+https://s1.mvzd.ru/content/re/le/Release_for_RuTracker_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://1rus.ru/content/py/ae/3256325_JPG_720x406.webp" group-title="Познавательные и наука",Токийская история (1953)
+https://s6.mvzd.ru/content/o2/s7/Tokiyskaya_povest_film_1953__1080p.m3u8
