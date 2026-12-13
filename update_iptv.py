@@ -13,7 +13,7 @@ SOURCES = [
 ]
 
 # 2. Ключевые слова (учтены опечатки и варианты написания)
-KEYWORDS = ["antenna". "amedia", "tv1000", "viasat", "viassat", "discovery", "discavery", "viju"]
+KEYWORDS = ["antenna", "amedia", "tv1000", "viasat", "viassat", "discovery", "discavery", "viju"]
 
 OUTPUT_FILE = "my_channels.m3u"
 TIMEOUT = 4
