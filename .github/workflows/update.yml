@@ -30,7 +30,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@https://github.com"
-          git add my_channels.m3u
+          git add my_channels.m3u update.log
           if ! git diff --staged --quiet; then
             git commit -m "Автообновление плейлиста"
             git push
