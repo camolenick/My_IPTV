@@ -1,5 +1,5 @@
 import concurrent.futures
-from datetime import datetime
+from datetime import datetime, timezone
 import re
 import time
 import requests
@@ -20,7 +20,7 @@ SOURCES = [
     f"{BASE_RAW}/Free-TV/IPTV/master/playlist.m3u8",
 ]
 
-# 2. Ссылки на EPG (телепрограмму) для заголовка #EXTM3U
+# 2. Ссылки на EPG (телепрограмму)
 EPG_URLS = ",".join([
     "https://iptvx." + "one/epg/epg.xml.gz",
     "https://epg." + "one/epg2.xml.gz",
@@ -70,10 +70,18 @@ CATEGORIES = {
         "киносемья",
         "киносвидание",
         "мужское кино",
+        "cinema",
         "amedia",
         "antenna",
-        "cinema",
-        "kino zal"
+        "18+",
+        "старшим",
+        "взрослые",
+        "дорослим",
+        "kino zal",
+        "история",
+        "сериалы",
+        "детективы",
+        "приключения"
     ],
 }
 
@@ -86,9 +94,29 @@ log_lines = []
 
 
 def log(msg):
-    """Выводит сообщение в консоль Actions и сохраняет в список для файла update.log."""
     print(msg)
     log_lines.append(msg)
+
+
+def clean_display_title(raw_title):
+    """Очищает отображаемое название канала для точного распознавания EPG в плеере."""
+    title = raw_title.strip()
+    # Убираем префиксы стран/провайдеров в начале: "RU: ", "UA | ", "[RU] "
+    title = re.sub(
+        r"^(\[?[A-Z]{2,3}\]?\s*[:|\-]\s*)", "", title, flags=re.IGNORECASE
+    )
+    # Убираем любые пометки в квадратных и круглых скобках: [1080p], (Geo-blocked), [Not 24/7]
+    title = re.sub(r"\s*[\[\(][^\]\)]*[\]\)]", "", title)
+    # Убираем технические хвосты качества и региона в конце названия
+    title = re.sub(
+        r"\s+\b(hd|fhd|uhd|4k|sd|hq|orig|original|ru|ua|by|kz)\b$",
+        "",
+        title,
+        flags=re.IGNORECASE,
+    )
+    # Схлопываем двойные пробелы
+    title = re.sub(r"\s{2,}", " ", title).strip()
+    return title or raw_title.strip()
 
 
 def detect_category(channel_name_lower):
@@ -98,26 +126,23 @@ def detect_category(channel_name_lower):
     return None
 
 
-def set_group_title(extinf_line, group_name):
-    """Меняет только group-title, сохраняя tvg-id, tvg-logo и остальные теги для EPG."""
-    cleaned = re.sub(
+def format_extinf(extinf_line, group_name, clean_title):
+    """Обновляет group-title и заменяет грязное название канала на очищенное."""
+    cleaned_meta = re.sub(
         r'\s*group-title="[^"]*"', "", extinf_line, flags=re.IGNORECASE
     )
-    if "," in cleaned:
-        meta_part, title_part = cleaned.split(",", 1)
-        return f'{meta_part} group-title="{group_name}",{title_part}'
-    return cleaned
+    if "," in cleaned_meta:
+        meta_part, _ = cleaned_meta.split(",", 1)
+        return f'{meta_part} group-title="{group_name}",{clean_title}'
+    return cleaned_meta
 
 
-def normalize_name(extinf_line):
-    raw_name = extinf_line.split(",")[-1].strip().lower()
-    clean_name = re.sub(
-        r"\b(hd|fhd|uhd|4k|sd|ru|ua|by|kz|orig|original|hq|\+1|\+2|\+3|\+4|\+7)\b",
-        "",
-        raw_name,
-    )
-    clean_name = re.sub(r"[^a-zа-я0-9]", "", clean_name)
-    return clean_name or raw_name
+def normalize_name(clean_title):
+    """Создает ключ для поиска дубликатов на основе уже очищенного имени."""
+    name_lower = clean_title.lower()
+    name_lower = re.sub(r"\b(\+1|\+2|\+3|\+4|\+7)\b", "", name_lower)
+    key = re.sub(r"[^a-zа-я0-9]", "", name_lower)
+    return key or name_lower
 
 
 def parse_playlists(sources):
@@ -143,8 +168,9 @@ def parse_playlists(sources):
         for i in range(len(lines)):
             line = lines[i].strip()
             if line.startswith("#EXTINF:"):
-                channel_title = line.split(",")[-1].lower()
-                category = detect_category(channel_title)
+                raw_title = line.split(",")[-1]
+                clean_title = clean_display_title(raw_title)
+                category = detect_category(clean_title.lower())
 
                 if category and i + 1 < len(lines):
                     stream_url = lines[i + 1].strip()
@@ -153,14 +179,18 @@ def parse_playlists(sources):
                         and stream_url not in seen_urls
                     ):
                         seen_urls.add(stream_url)
-                        updated_extinf = set_group_title(line, category)
-                        candidates.append((updated_extinf, stream_url, category))
+                        updated_extinf = format_extinf(
+                            line, category, clean_title
+                        )
+                        candidates.append(
+                            (updated_extinf, stream_url, category, clean_title)
+                        )
 
     return candidates
 
 
 def check_stream_speed(item):
-    extinf, stream_url, category = item
+    extinf, stream_url, category, clean_title = item
     headers = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
     start_time = time.monotonic()
     try:
@@ -171,16 +201,16 @@ def check_stream_speed(item):
                 chunk = next(r.iter_content(chunk_size=1024), None)
                 if chunk:
                     elapsed = time.monotonic() - start_time
-                    return (extinf, stream_url, elapsed, category)
+                    return (extinf, stream_url, elapsed, category, clean_title)
     except Exception:
         pass
     return None
 
 
 def main():
-    log(
-        f"=== Запуск обновления: {datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S')} UTC ==="
-    )
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    log(f"=== Запуск обновления: {now_utc} UTC ===")
+
     candidates = parse_playlists(SOURCES)
     log(f"Найдено кандидатов: {len(candidates)}")
 
@@ -193,40 +223,35 @@ def main():
             results = executor.map(check_stream_speed, candidates)
             for res in results:
                 if res is not None:
-                    extinf, stream_url, speed, category = res
-                    norm_name = normalize_name(extinf)
+                    extinf, stream_url, speed, category, clean_title = res
+                    norm_key = normalize_name(clean_title)
                     if (
-                        norm_name not in best_channels
-                        or speed < best_channels[norm_name][2]
+                        norm_key not in best_channels
+                        or speed < best_channels[norm_key][2]
                     ):
-                        best_channels[norm_name] = (
+                        best_channels[norm_key] = (
                             extinf,
                             stream_url,
                             speed,
                             category,
+                            clean_title,
                         )
 
     sorted_channels = sorted(
-        best_channels.values(),
-        key=lambda x: (x[3], x[0].split(",")[-1].strip()),
+        best_channels.values(), key=lambda x: (x[3], x[4])
     )
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        # Записываем заголовок с привязанной телепрограммой (EPG)
         f.write(f'#EXTM3U url-tvg="{EPG_URLS}" tvg-shift=0\n')
-        for extinf, stream_url, speed, category in sorted_channels:
+        for extinf, stream_url, speed, category, clean_title in sorted_channels:
             f.write(f"{extinf}\n{stream_url}\n")
-            log(
-                f"[OK | {speed:.2f}с] [{category}] {extinf.split(',')[-1].strip()}"
-            )
+            log(f"[OK | {speed:.2f}с] [{category}] {clean_title}")
 
     log(f"\nГотово! Сохранено уникальных рабочих каналов: {len(sorted_channels)}")
 
-    # Сохраняем лог в файл репозитория
     with open(LOG_FILE, "w", encoding="utf-8") as lf:
         lf.write("\n".join(log_lines))
 
 
 if __name__ == "__main__":
     main()
-
