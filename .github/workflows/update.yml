@@ -38,3 +38,4 @@ jobs:
             git commit -m "Автообновление плейлиста"
             git push
           fi
+
