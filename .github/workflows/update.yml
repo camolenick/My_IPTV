@@ -2,13 +2,10 @@ name: Auto Update IPTV Playlist
 
 on:
   schedule:
-    # Запуск каждые 6 часов (по UTC)
     - cron: '0 */6 * * *'
-  # Позволяет запускать скрипт вручную кнопкой во вкладке Actions
   workflow_dispatch:
 
 permissions:
-  # Даем скрипту право сохранять обновленный файл в репозиторий
   contents: write
 
 jobs:
@@ -16,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Скачивание репозитория
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Установка Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Установка библиотеки requests
         run: pip install requests
@@ -38,4 +35,3 @@ jobs:
             git commit -m "Автообновление плейлиста"
             git push
           fi
-
