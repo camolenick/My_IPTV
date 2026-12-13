@@ -71,7 +71,9 @@ CATEGORIES = {
         "киносвидание",
         "мужское кино",
         "amedia",
-        "antenna"
+        "antenna",
+        "cinema",
+        "kino zal"
     ],
 }
 
