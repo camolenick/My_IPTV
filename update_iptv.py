@@ -3,35 +3,31 @@ import re
 import time
 import requests
 
-# 1. Источники плейлистов (добавьте свои ссылки или пути к файлам в репозитории)
+# 1. Источники (подключены локальные файлы из вашего репозитория + открытый плейлист)
 SOURCES = [
+    "261212_1165_Full",
+    "3453_filtered_playlist.m3u",
+    "2965_filtered_playlist.m3u",
+    "1102_filtered_playlist.m3u",
     "https://github.io",
-    # Вы также можете указать локальные файлы из вашего репозитория, например:
-    # "261212_1165_Full",
 ]
 
-# 2. Ключевые слова для поиска (учтены опечатки и варианты написания)
-KEYWORDS = ["viasat", "viassat", "discovery", "discavery", "viju"]
+# 2. Ключевые слова (учтены опечатки и варианты написания)
+KEYWORDS = ["antenna". "amedia", "tv1000", "viasat", "viassat", "discovery", "discavery", "viju"]
 
-# 3. Настройки
 OUTPUT_FILE = "my_channels.m3u"
 TIMEOUT = 4
 MAX_WORKERS = 20
 
-
 def normalize_name(extinf_line):
-    """Извлекает название канала и очищает его от мусора для поиска дубликатов."""
     raw_name = extinf_line.split(",")[-1].strip().lower()
-    # Удаляем пометки качества и лишние символы, чтобы 'Viasat History HD' и 'Viasat History' считались одним каналом
     clean_name = re.sub(
         r"\b(hd|fhd|uhd|4k|sd|ru|ua|orig|original|\+2|\+4)\b", "", raw_name
     )
     clean_name = re.sub(r"[^a-zа-я0-9]", "", clean_name)
     return clean_name or raw_name
 
-
 def parse_playlists(sources, keywords):
-    """Собирает кандидатов из сетевых и локальных источников."""
     candidates = []
     seen_urls = set()
 
@@ -47,7 +43,7 @@ def parse_playlists(sources, keywords):
                 with open(src, "r", encoding="utf-8", errors="ignore") as f:
                     content = f.read()
         except Exception as e:
-            print(f"  [!] Ошибка чтения {src}: {e}")
+            print(f"  [!] Пропуск источника {src}: {e}")
             continue
 
         lines = content.splitlines()
@@ -66,9 +62,7 @@ def parse_playlists(sources, keywords):
 
     return candidates
 
-
 def check_stream_speed(item):
-    """Проверяет работоспособность потока и замеряет время отклика (в секундах)."""
     extinf, stream_url = item
     headers = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
     start_time = time.monotonic()
@@ -85,37 +79,32 @@ def check_stream_speed(item):
         pass
     return None
 
-
 def main():
     candidates = parse_playlists(SOURCES, KEYWORDS)
     print(f"Найдено кандидатов: {len(candidates)}")
 
-    if not candidates:
-        return
+    best_channels = {}
 
-    best_channels = {}  # Словарь: {нормализованное_имя: (extinf, url, время_отклика)}
+    if candidates:
+        with concurrent.futures.ThreadPoolExecutor(
+            max_workers=MAX_WORKERS
+        ) as executor:
+            results = executor.map(check_stream_speed, candidates)
+            for res in results:
+                if res is not None:
+                    extinf, stream_url, speed = res
+                    norm_name = normalize_name(extinf)
+                    if (
+                        norm_name not in best_channels
+                        or speed < best_channels[norm_name][2]
+                    ):
+                        best_channels[norm_name] = (extinf, stream_url, speed)
 
-    with concurrent.futures.ThreadPoolExecutor(
-        max_workers=MAX_WORKERS
-    ) as executor:
-        results = executor.map(check_stream_speed, candidates)
-        for res in results:
-            if res is not None:
-                extinf, stream_url, speed = res
-                norm_name = normalize_name(extinf)
-
-                # Если канала еще нет в словаре или текущая ссылка быстрее предыдущей — сохраняем
-                if (
-                    norm_name not in best_channels
-                    or speed < best_channels[norm_name][2]
-                ):
-                    best_channels[norm_name] = (extinf, stream_url, speed)
-
-    # Сортируем каналы по алфавиту для удобства в плеере
     sorted_channels = sorted(
         best_channels.values(), key=lambda x: x[0].split(",")[-1].strip()
     )
 
+    # Файл создается всегда, даже если рабочих каналов пока 0
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write("#EXTM3U\n")
         for extinf, stream_url, speed in sorted_channels:
@@ -126,7 +115,5 @@ def main():
         f"\nГотово! Сохранено уникальных рабочих каналов: {len(sorted_channels)}"
     )
 
-
 if __name__ == "__main__":
     main()
-
