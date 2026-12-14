@@ -264,7 +264,7 @@ def parse_playlists(sources):
 
 
 def check_stream_speed(item):
-    extinf, stream_url, category, clean_title = item, lang
+    extinf, stream_url, category, clean_title, lang = item
     headers = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
     start_time = time.monotonic()
     try:
@@ -297,9 +297,9 @@ def main():
             results = executor.map(check_stream_speed, candidates)
             for res in results:
                 if res is not None:
-                    extinf, stream_url, speed, category, clean_title = res
-                    norm_key = make_dedup_key(clean_title, lang)
-                    if (
+                     extinf, stream_url, speed, category, clean_title, lang = res
+                     norm_key = make_dedup_key(clean_title, lang)
+                     if (
                         norm_key not in best_channels
                         or speed < best_channels[norm_key][2]
                     ):
