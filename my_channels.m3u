@@ -43,6 +43,12 @@ http://141.94.193.53:80/VIASAT3_HD/index.m3u8
 https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 group-title="Viasat и Viju",Vip Premiere
 https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 group-title="Viasat и Viju",viju History
+http://176.113.48.221:8986/40
+#EXTINF:-1 group-title="Viasat и Viju",viju NATURE
+http://176.113.48.221:8986/59
+#EXTINF:-1 tvg-id="viju TV1000 HD"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8048/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Viasat и Viju",viju TV1000
+https://live.uspeh.my/8048/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 group-title="Viasat и Viju",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #EXTINF:-1 tvg-id="viju TV1000 новелла HD"  tvg-logo="https://icon.uspeh.my/icon/Viju%20TV1000%20%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0.png" catchup-days="0" group-title="Viasat и Viju",viju TV1000 новелла
@@ -54,21 +60,15 @@ https://live.uspeh.my/8108/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="viju+ Megahit HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Megahit%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8109/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Viasat и Viju",viju+ Megahit
 https://live.uspeh.my/8109/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 group-title="Viasat и Viju",viju+ Planet
-http://176.113.48.221:8986/98
+http://176.113.48.221:8986/116
 #EXTINF:-1 group-title="Viasat и Viju",viju+ Planet HD р
 http://176.113.48.221:8986/31
 #EXTINF:-1 tvg-id="viju+ Premiere HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Premiere%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8119/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Viasat и Viju",viju+ Premiere
 https://live.uspeh.my/8119/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="viju+ Serial HD"  tvg-logo="https://icon.uspeh.my/icon/Viju+%20Serial%20HD%20orig.png" catchup-days="0" group-title="Viasat и Viju",viju+ Serial
 https://live.uspeh.my/9222/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 group-title="Viasat и Viju",vijuTV1000
-http://85.117.37.43/vijuTV1000/index.m3u8
-#EXTINF:-1 group-title="Viasat и Viju",vijuhistory
-http://85.117.37.43/vijuhistory/index.m3u8
-#EXTINF:-1 group-title="Viasat и Viju",vijunature
-http://85.117.37.43/vijunature/index.m3u8
-#EXTINF:-1 tvg-name="70s Cinema" tvg-logo="https://i.imgur.com/wk9Baz9.png" group-title="Кино и сериалы",70s Cinema
-http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d878d3d19b30007d2e782/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=96&deviceId=5f4d878d3d19b30007d2e782&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-id="70sCinema.us@SD" tvg-logo="https://i.imgur.com/mgXeEE4.png" group-title="Кино и сериалы",70s Cinema
+https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 #EXTINF:-1 tvg-id="AMEDIA Premium HD"  tvg-logo="https://icon.uspeh.my/icon/Amedia%20Premium%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8215/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Кино и сериалы",AMEDIA Premium
 https://live.uspeh.my/8215/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="AntennaAziatskieBoeviki.ru" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="Кино и сериалы",ANTENNA Азиатские боевики
@@ -215,8 +215,8 @@ https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/antennasud/master.m3u8
 https://live-antennasud.cdn.netrw.it/antennasud/hls/ccr/extra/master.m3u8
 #EXTINF:-1 tvg-id="AsianetCinema.in@SD" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png" group-title="Кино и сериалы",Asianet Cinema
 https://b-tr1.planetcast.in/asianet/master.m3u8
-#EXTINF:-1 tvg-id="BCU Cinema HD"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Cinema%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8891/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",BCU Cinema
-https://live.uspeh.my/8891/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="BCU Cinema+ HD"  tvg-logo="https://icon.uspeh.my/icon/BCU%20Cinema+%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8892/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",BCU Cinema+
+https://live.uspeh.my/8892/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="BETCinema.us@SD" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" group-title="Кино и сериалы",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 #EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png" group-title="Кино и сериалы",Bhojpuri Cinema
@@ -227,36 +227,36 @@ http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/58af4c093a41ca9d4ec
 https://live.uspeh.my/8952/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan Emergency Room HD"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%A1%D0%BA%D0%BE%D1%80%D0%B0%D1%8F%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8821/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Emergency Room
 https://live.uspeh.my/8821/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="CineMan Marvel HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-marvel.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8951/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Marvel
-https://live.uspeh.my/8951/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="CineMan Marvel HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-marvel.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8951/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Marvel
+https://live.uspeh.my/8951/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan MiniSeries HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-miniseries.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8961/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan MiniSeries
 https://live.uspeh.my/8961/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="CineMan Premium HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-premium.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8967/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Premium
-https://live.uspeh.my/8967/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="CineMan Premium HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-premium.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8967/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Premium
+https://live.uspeh.my/8967/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="CineMan TOP HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-top.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8959/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan TOP
 https://live.uspeh.my/8959/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan VHS HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-vhs.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8807/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan VHS
 https://live.uspeh.my/8807/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan Дубляж СССР HD"  tvg-logo="https://icon.uspeh.my/icon/CineManDUBCCCP.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9498/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Дубляж СССР
 https://live.uspeh.my/9498/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="CineMan Катастрофы HD"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%9A%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D1%8B.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8957/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Катастрофы
-https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="CineMan Комедийные сериалы HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-komseri.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8958/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Комедийные сериалы
-https://live.uspeh.my/8958/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="CineMan Катастрофы HD"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%9A%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D1%8B.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8957/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Катастрофы
+https://live.uspeh.my/8957/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="CineMan Комедийные сериалы HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-komseri.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8958/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Комедийные сериалы
+https://live.uspeh.my/8958/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan Криминальные Сериалы HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-gluhar.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8772/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Криминальные Сериалы
 https://live.uspeh.my/8772/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="CineMan Лесник HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-lesnik.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8767/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Лесник
-https://live.uspeh.my/8767/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="CineMan Мелодрама HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-melodrama.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8955/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Мелодрама
-https://live.uspeh.my/8955/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="CineMan Ментовские войны HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-musw.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8802/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Ментовские войны
-https://live.uspeh.my/8802/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="CineMan ПёС + ЛИХАЧ HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-pes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8824/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan ПёС + ЛИХАЧ
-https://live.uspeh.my/8824/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="CineMan Расследование авиакатастроф HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-aircrash.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8826/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Расследование авиакатастроф
-https://live.uspeh.my/8826/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="CineMan СССР HD"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%A1%D0%A1%D0%A1%D0%A0%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9121/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan СССР
-https://live.uspeh.my/9121/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="CineMan Лесник HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-lesnik.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8767/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Лесник
+https://live.uspeh.my/8767/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="CineMan Мелодрама HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-melodrama.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8955/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Мелодрама
+https://live.uspeh.my/8955/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="CineMan Ментовские войны HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-musw.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8802/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Ментовские войны
+https://live.uspeh.my/8802/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="CineMan ПёС + ЛИХАЧ HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-pes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8824/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan ПёС + ЛИХАЧ
+https://live.uspeh.my/8824/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="CineMan Расследование авиакатастроф HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-aircrash.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8826/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Расследование авиакатастроф
+https://live.uspeh.my/8826/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="CineMan СССР HD"  tvg-logo="https://icon.uspeh.my/icon/CineMan%20%D0%A1%D0%A1%D0%A1%D0%A0%20HD.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/9121/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan СССР
+https://live.uspeh.my/9121/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan Сваты HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-svaty.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8825/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Сваты
 https://live.uspeh.my/8825/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan Триллер HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-thriller.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8954/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Триллер
@@ -265,8 +265,6 @@ https://live.uspeh.my/8954/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 https://live.uspeh.my/8960/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="CineMan Фитнес HD"  tvg-logo="https://icon.uspeh.my/icon/cineman-fitnes.png" catchup="default" catchup-days="1" catchup-source="https://live.uspeh.my/8771/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="1" group-title="Кино и сериалы",CineMan Фитнес
 https://live.uspeh.my/8771/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
-#EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-logo="https://i.imgur.com/BY8UZa0.png" group-title="Кино и сериалы",CineMaraton
-https://live.colatvromania.com/cinemaraton/manifest
 #EXTINF:-1 tvg-name="Cinema Italiano – Pluto TV" tvg-logo="https://i.imgur.com/drDX5DC.png" tvg-id="PlutoTVCinemaItalianoItaly.it" group-title="Кино и сериалы",Cinema Italiano – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa7d8359b270007861489/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/226?unique=2026-07-27+13%3A37%3A32.858124&access_token=b2c8a399-c663-4a02-b7fc-f3c1f186c698" group-title="Кино и сериалы",Cinema Time
@@ -281,6 +279,8 @@ http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@SD" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="Кино и сериалы",Cinemax Asia
 https://tinyurl.com/44efw2rx
+#EXTINF:-1 tvg-id="CinemaxAsia.sg@Vietnam" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="Кино и сериалы",Cinemax Asia Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-id="CinemaxClassics.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png" group-title="Кино и сериалы",Cinemax Classics
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxHits.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" group-title="Кино и сериалы",Cinemax Hits
@@ -307,20 +307,20 @@ https://gcinemahls.wns.live/hls/stream.m3u8
 https://live.uspeh.my/9073/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="La7Cinema.it@HD" tvg-logo="https://i.imgur.com/khPweok.png" group-title="Кино и сериалы",La7 Cinema
 http://102.129.186.182:81/la7d/index.m3u8
-#EXTINF:-1 tvg-id="MM USSR Приключения HD"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8615/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3" group-title="Кино и сериалы",MM USSR Приключения
-https://live.uspeh.my/8615/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-id="MM Приключения HD"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8779/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3" group-title="Кино и сериалы",MM Приключения
-https://live.uspeh.my/8779/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-id="MM USSR Приключения HD"  tvg-logo="https://icon.uspeh.my/icon/MM%20USSR%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8615/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="3" group-title="Кино и сериалы",MM USSR Приключения
+https://live.uspeh.my/8615/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="MM Приключения HD"  tvg-logo="https://icon.uspeh.my/icon/MM%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8779/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="3" group-title="Кино и сериалы",MM Приключения
+https://live.uspeh.my/8779/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 tvg-id="MaverickBlackCinema.us@SD" tvg-logo="https://images.fubo.tv/station_logos/maverick_black_cinema_c.png" group-title="Кино и сериалы",Maverick Black Cinema
 https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Cinema" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png" tvg-id="NovaCinema.cz" tvg-chno="9" tvg-country="CZ" group-title="Кино и сериалы",Nova Cinema
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
 #EXTINF:-1 tvg-id="PersianaCinema.fr@SD" tvg-logo="https://i.imgur.com/hgIro9r.png" group-title="Кино и сериалы",Persiana Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de@IT" tvg-logo="https://images.pluto.tv/channels/608aa7d8359b270007861489/colorLogoPNG.png" group-title="Кино и сериалы",Pluto TV Cinema Italiano
 https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCinemaOrientale.de@IT" tvg-logo="https://images.pluto.tv/channels/6786235bd648bf0008c2780a/colorLogoPNG.png" group-title="Кино и сериалы",Pluto TV Cinema Orientale
 https://jmp2.uk/plu-6786235bd648bf0008c2780a.m3u8
-#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Кино и сериалы",Pro Cinema
-https://live.colatvromania.com/procinema/manifest
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa@SD" tvg-logo="https://i.imgur.com/pGgp38I.png" group-title="Кино и сериалы",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ShubhCinemaTV.in@SD" tvg-logo="https://i.imgur.com/RQhorAG.png" group-title="Кино и сериалы",Shubh Cinema TV
@@ -351,26 +351,16 @@ http://85.117.61.84/amedia1/index.m3u8
 http://85.117.61.84/amedia2/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",cinema
 http://85.117.61.84/cinema/index.m3u8
-#EXTINF:-1 tvg-id="КИНОПРЕМЬЕРА"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%D0%B0%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8199/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Кино и сериалы",КИНОПРЕМЬЕРА
-https://live.uspeh.my/8199/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="КИНОПРЕМЬЕРА"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%D0%B0%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8199/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="7" group-title="Кино и сериалы",КИНОПРЕМЬЕРА
+https://live.uspeh.my/8199/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="КИНОСЕМЬЯ"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B8%D0%BD%D0%BE%D1%81%D0%B5%D0%BC%D1%8C%D1%8F%20HD%20orig.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8047/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="7" group-title="Кино и сериалы",КИНОСЕМЬЯ
 https://live.uspeh.my/8047/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
 #EXTINF:-1 group-title="Кино и сериалы",КиноХит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/y1/o4/OKSM8mP4jI02kaCiMTgQ_720x406.webp" group-title="Кино и сериалы",Ледниковый период: Приключения Бака
-https://s6.mvzd.ru/content/0b/r3/Lednikovyy_period_Priklyucheniya_Baka_The_Ice_Age_Adventures_of_Buck_W_1080p.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Мужское кино
 http://185.76.10.53:8080/srv5/interesnoetv/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/41/98/4-19_8__720x406.webp" group-title="Кино и сериалы",Приключения Паддингтона
-https://s4.mvzd.ru/content/pa/dd/Paddington_2014_BDRip_1080p_ExKinoRay_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/45/45/45458625632_JPG_720x406.webp" group-title="Кино и сериалы",Приключения Паддингтона 2
-https://s4.mvzd.ru/content/pa/dd/Paddington_2_2017_BDRip_1080p_ExKinoRay_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/mv/5b/MV5BYWMzZTk2NmEtODEzZS00ZDMwLWFhYmItMjBkMzcyNTQzNTU5XkEyXkFqcGc_V1__720x406.webp" group-title="Кино и сериалы",Приключения Реми
-https://s4.mvzd.ru/content/re/mi/Remi_sans_famille_2018_BDRip_1080p_seleZen_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/46/ag/d1dfaa05b1ca40e192bf65ee735c_720x406.webp" group-title="Кино и сериалы",Приключения Робин Гуда
-https://s6.mvzd.ru/content/j9/z7/00000_1080p.m3u8
 #EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/138?unique=2026-02-20+01%3A57%3A49.533570&access_token=285f2593-438c-483d-9e44-56623b9aad6b" group-title="Кино и сериалы",Фильмы сериалы трансляции
 http://kinowalk.hopto.org/id582512126_live
 #EXTINF:-1 tvg-id="AntennaHistory.ru" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="Познавательные и наука",ANTENNA История
@@ -415,8 +405,6 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Познавательные и наука",Discovery Channel Middle East & Africa
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Познавательные и наука",Discovery Channel Southeast Asia
-http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Познавательные и наука",Discovery Home & Health Latin America
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Познавательные и наука",Discovery Home & Health Latin America South
@@ -451,8 +439,8 @@ https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="HTVCTravelandLife.vn@SD" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" group-title="Познавательные и наука",HTVC Travel and Life
 https://freem3u.xyz/api/live/play.m3u8?vid=133
-#EXTINF:-1 tvg-id="History.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Познавательные и наука",History
-http://212.5.144.156:8080/history/index.m3u8
+#EXTINF:-1 tvg-id="History.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Познавательные и наука",History
+http://92.114.85.87:8015/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Познавательные и наука",History 2 Latin America
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="HistoryAsia.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Познавательные и наука",History Asia
@@ -475,8 +463,8 @@ http://38.250.174.39:8199/play/a03f/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 #EXTINF:-1 tvg-id="InvestigationbyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" group-title="Познавательные и наука",Investigation by Pluto TV
 https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
-#EXTINF:-1 tvg-id="Kernel TV Космос HD"  tvg-logo="https://icon.uspeh.my/icon/kernel_kosmoc.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9064/video-${start}-${duration}.m3u8?token=L63kuWtcoB6mpHg2&type=ott" timeshift="3" group-title="Познавательные и наука",Kernel TV Космос
-https://live.uspeh.my/9064/video.m3u8?token=L63kuWtcoB6mpHg2&type=ott
+#EXTINF:-1 tvg-id="Kernel TV Космос HD"  tvg-logo="https://icon.uspeh.my/icon/kernel_kosmoc.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9064/video-${start}-${duration}.m3u8?token=vx6V5iQj3YA9PNot&type=ott" timeshift="3" group-title="Познавательные и наука",Kernel TV Космос
+https://live.uspeh.my/9064/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-id="LoveNature.ca@4K" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Познавательные и наука",Love Nature
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@4KCzechia" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Познавательные и наука",Love Nature 4K Czechia
@@ -491,12 +479,12 @@ https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u
 http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
 #EXTINF:-1 tvg-id="NatGeoPeople.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/New_NatGeo_People_logo.svg/960px-New_NatGeo_People_logo.svg.png" group-title="Познавательные и наука",Nat Geo People
 http://92.114.85.87:8016/play/a003/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographic.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Познавательные и наука",National Geographic
-http://92.114.85.87:8006/play/a00a/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Познавательные и наука",National Geographic
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Познавательные и наука",National Geographic Latin America
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
-#EXTINF:-1 tvg-id="NationalGeographicWild.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Познавательные и наука",National Geographic Wild
-https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Познавательные и наука",National Geographic Wild
+http://92.114.85.87:8010/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Познавательные и наука",NatureTime AU
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@BR" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Познавательные и наука",NatureTime BR
@@ -537,8 +525,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playli
 https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="StingrayNaturescape.ca@SD" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Познавательные и наука",Stingray Naturescape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="TLC.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b1/TLC_%282021%29.svg/revision/latest?cb=20220703193228" group-title="Познавательные и наука",TLC
-http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="TLC.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Познавательные и наука",TLC
+http://88.212.7.14/live/tlc_hungary/index.m3u8
 #EXTINF:-1 tvg-name="TLC Finland" tvg-logo="https://i.imgur.com/0d5hP3A.png" tvg-id="TLCFinland.fi" tvg-chno="11" tvg-country="FI" group-title="Познавательные и наука",TLC Finland
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Познавательные и наука",TLC Latin America Brazil
@@ -569,23 +557,9 @@ https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="Познавательные и наука",Yichang Sanxia Travel & Life Channel
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/jb/1e/451452145_JPG_720x406.webp" group-title="Познавательные и наука",Американская история ужасов
-https://s5.mvzd.ru/content/05/38/Amerikanskaya_istoriya_uzhasov_1_sezon_01_seriya_iz_12_2011_x264_WEB-D_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/4c/c0/4cc0ace8394600570953a19ed50a7ea6_720x406.webp" group-title="Познавательные и наука",Бронкская история
-https://s4.mvzd.ru/content/ab/ro/A_Bronx_Tale_1993_h264_BDRip_1080p_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/15/21/152122152_JPG_720x406.webp" group-title="Познавательные и наука",Гора Преображения – история о Святом Савве
-https://s4.mvzd.ru/content/go/ra/Gora_so_zvukom_2_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/47/85/47852145_JPG_720x406.webp" group-title="Познавательные и наука",Загадочная история Бенджамина Баттона
-https://s4.mvzd.ru/content/za/ga/Zagadochnaya_istoriya_Bendzhamina_Battona_2008_BDRip_1080p_HEVC_10_bit_1080p.m3u8
-#EXTINF:-1 group-title="Познавательные и наука",Затерянные в космосе
-https://s3.mvzd.ru/content/za/te/Zaterjannye_v_kosmose_1998_XviD_DVDRip_kinozal_tv_1080p.m3u8
 #EXTINF:-1 group-title="Познавательные и наука",Моя Планета
 https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
 #EXTINF:-1 group-title="Познавательные и наука",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="Познавательные и наука",Наука 2.0
 http://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 group-title="Познавательные и наука",Тихоокеанский рубеж
-https://s1.mvzd.ru/content/re/le/Release_for_RuTracker_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://1rus.ru/content/py/ae/3256325_JPG_720x406.webp" group-title="Познавательные и наука",Токийская история
-https://s6.mvzd.ru/content/o2/s7/Tokiyskaya_povest_film_1953__1080p.m3u8
