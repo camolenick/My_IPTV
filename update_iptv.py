@@ -19,6 +19,7 @@ SOURCES = [
     f"{BASE_IO}/index.m3u",
     f"{BASE_IO}/languages/rus.m3u",
     f"{BASE_IO}/languages/ukr.m3u",
+    f"{BASE_IO}/languages/eng.m3u", 
     f"{BASE_IO}/categories/documentary.m3u",
     f"{BASE_RAW}/Free-TV/IPTV/master/playlist.m3u8",
     f"{BASE_RAW}/slava-67/TV/IPTV/iptv.m3u",
@@ -151,6 +152,22 @@ def normalize_name(clean_title):
     name_lower = re.sub(r"\b(\+1|\+2|\+3|\+4|\+7)\b", "", name_lower)
     key = re.sub(r"[^a-zа-я0-9]", "", name_lower)
     return key or name_lower
+    
+def is_allowed_language(meta_line, raw_label):
+    tag_match = re.search(r'tvg-language="([^"]+)"', meta_line, re.I)
+    if tag_match:
+        found = {x.strip().lower() for x in re.split(r"[,;/]", tag_match.group(1))}
+        if not found & {"russian", "ukrainian", "english", "rus", "ukr", "eng", "ru", "ua", "en"}:
+            return False
+
+    other_langs = r"(?:^|[\[\(\|\s])(?:TR|ES|FR|DE|IT|PL|AR|RO|BG|PT|NL|GR|CZ|SK|HU|CN|JP|KR|IN|HI|FA|AZ|UZ|KZ)(?:[\]\)\|\s:\-]|$)"
+    if re.search(other_langs, f"{meta_line} {raw_label}", re.I):
+        return False
+
+    if not re.match(r"^[a-zA-Zа-яА-ЯёЁіІїЇєЄґҐ0-9\s\+\-\&\/\(\)\[\]\|\:\.\!\*\,\_\'\"\#\@\%]+$", raw_label):
+        return False
+
+    return bool(re.search(r"[a-zA-Zа-яА-ЯёЁіІїЇєЄґҐ]", raw_label))
 
 
 def parse_playlists(sources):
@@ -177,6 +194,8 @@ def parse_playlists(sources):
             line = lines[i].strip()
             if line.startswith("#EXTINF:"):
                 raw_title = line.split(",")[-1]
+                if not is_allowed_language(line, raw_title):
+                    continue
                 clean_title = clean_display_title(raw_title)
                 category = detect_category(clean_title.lower())
 
