@@ -13,6 +13,7 @@ SOURCES = [
     "3453_filtered_playlist.m3u",
     "2965_filtered_playlist.m3u",
     "1102_filtered_playlist.m3u",
+    "2067_First.m3u",
     f"{BASE_IO}/index.m3u",
     f"{BASE_IO}/languages/rus.m3u",
     f"{BASE_IO}/languages/ukr.m3u",
