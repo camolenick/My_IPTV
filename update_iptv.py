@@ -107,7 +107,7 @@ def log(msg):
     log_lines.append(msg)
 
 
-def clean_display_title(raw_title):
+def clean_display_title(raw_title, lang="RU"):
     """Очищает отображаемое название канала для точного распознавания EPG в плеере."""
     title = raw_title.strip()
     # Убираем префиксы стран/провайдеров в начале: "RU: ", "UA | ", "[RU] "
@@ -125,7 +125,9 @@ def clean_display_title(raw_title):
     )
     # Схлопываем двойные пробелы
     title = re.sub(r"\s{2,}", " ", title).strip()
-    return title or raw_title.strip()
+    base_name = re.sub(r"\s{2,}", " ", title).strip() or raw_title.strip()
+    return f"{base_name} ({lang})"
+
 
 
 def detect_category(channel_name_lower):
@@ -169,6 +171,42 @@ def is_allowed_language(meta_line, raw_label):
 
     return bool(re.search(r"[a-zA-Zа-яА-ЯёЁіІїЇєЄґҐ]", raw_label))
 
+def detect_language(meta_line, raw_label, source_url=""):
+    """Определяет язык канала (RU, UA или EN) по источнику, тегам или алфавиту."""
+    src_lower = source_url.lower()
+    if "rus.m3u" in src_lower:
+        return "RU"
+    if "ukr.m3u" in src_lower or ".ua/" in src_lower:
+        return "UA"
+    if "eng.m3u" in src_lower:
+        return "EN"
+
+    tag_match = re.search(r'tvg-language="([^"]+)"', meta_line, re.I)
+    if tag_match:
+        langs = {x.strip().lower() for x in re.split(r"[,;/]", tag_match.group(1))}
+        if langs & {"ukrainian", "ukr", "ua"}:
+            return "UA"
+        if langs & {"russian", "rus", "ru"}:
+            return "RU"
+        if langs & {"english", "eng", "en"}:
+            return "EN"
+
+    combined = f"{meta_line} {raw_label}"
+    if re.search(r"(?:^|[\[\(\|\s])(?:UA|UKR)(?:[\]\)\|\s:\-]|$)", combined, re.I):
+        return "UA"
+    if re.search(r"(?:^|[\[\(\|\s])(?:RU|RUS)(?:[\]\)\|\s:\-]|$)", combined, re.I):
+        return "RU"
+    if re.search(r"(?:^|[\[\(\|\s])(?:EN|ENG|US|UK)(?:[\]\)\|\s:\-]|$)", combined, re.I):
+        return "EN"
+
+    if re.search(r"[іІїЇєЄґҐ]", raw_label):
+        return "UA"
+    if re.search(r"[а-яА-ЯёЁ]", raw_label):
+        return "RU"
+
+    return "EN"
+
+
 
 def parse_playlists(sources):
     candidates = []
@@ -196,7 +234,8 @@ def parse_playlists(sources):
                 raw_title = line.split(",")[-1]
                 if not is_allowed_language(line, raw_title):
                     continue
-                clean_title = clean_display_title(raw_title)
+                lang = detect_language(line, raw_title, src)
+                clean_title = clean_display_title(raw_title, lang)
                 category = detect_category(clean_title.lower())
 
                 if category and i + 1 < len(lines):
