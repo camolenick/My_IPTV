@@ -8,6 +8,8 @@ import requests
 BASE_IO = "https://iptv-org." + "github.io/iptv"
 BASE_RAW = "https://raw." + "githubusercontent.com"
 
+
+
 SOURCES = [
     "261212_1165_Full",
     "3453_filtered_playlist.m3u",
@@ -19,6 +21,9 @@ SOURCES = [
     f"{BASE_IO}/languages/ukr.m3u",
     f"{BASE_IO}/categories/documentary.m3u",
     f"{BASE_RAW}/Free-TV/IPTV/master/playlist.m3u8",
+    f"{BASE_RAW}/slava-67/TV/IPTV/iptv.m3u",
+    f"{BASE_RAW}/slava-67/TV/refs/heads/IPTV/provayder.m3u",
+    "https://tva.org.ua/ip/sam/vpn.m3u",
 ]
 
 # 2. Ссылки на EPG (телепрограмму)
