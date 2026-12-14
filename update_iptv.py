@@ -126,7 +126,10 @@ def clean_display_title(raw_title, lang="RU"):
     # Схлопываем двойные пробелы
     title = re.sub(r"\s{2,}", " ", title).strip()
     base_name = re.sub(r"\s{2,}", " ", title).strip() or raw_title.strip()
-    return f"{base_name} ({lang})"
+    if lang == "EN":
+        return f"{base_name} (EN)"
+    return base_name
+
 
 
 
@@ -154,6 +157,12 @@ def normalize_name(clean_title):
     name_lower = re.sub(r"\b(\+1|\+2|\+3|\+4|\+7)\b", "", name_lower)
     key = re.sub(r"[^a-zа-я0-9]", "", name_lower)
     return key or name_lower
+
+def make_dedup_key(title, lang_code):
+    low = re.sub(r"\b\+\d\b", "", title.lower())
+    clean = re.sub(r"[^a-zа-я0-9]", "", low) or low
+    return f"{clean}_{lang_code.lower()}"
+
     
 def is_allowed_language(meta_line, raw_label):
     tag_match = re.search(r'tvg-language="([^"]+)"', meta_line, re.I)
@@ -249,14 +258,13 @@ def parse_playlists(sources):
                             line, category, clean_title
                         )
                         candidates.append(
-                            (updated_extinf, stream_url, category, clean_title)
+                            (updated_extinf, stream_url, category, clean_title, lang)
                         )
-
     return candidates
 
 
 def check_stream_speed(item):
-    extinf, stream_url, category, clean_title = item
+    extinf, stream_url, category, clean_title = item, lang
     headers = {"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}
     start_time = time.monotonic()
     try:
@@ -267,7 +275,7 @@ def check_stream_speed(item):
                 chunk = next(r.iter_content(chunk_size=1024), None)
                 if chunk:
                     elapsed = time.monotonic() - start_time
-                    return (extinf, stream_url, elapsed, category, clean_title)
+                    return (extinf, stream_url, elapsed, category, clean_title, lang)
     except Exception:
         pass
     return None
@@ -290,7 +298,7 @@ def main():
             for res in results:
                 if res is not None:
                     extinf, stream_url, speed, category, clean_title = res
-                    norm_key = normalize_name(clean_title)
+                    norm_key = make_dedup_key(clean_title, lang)
                     if (
                         norm_key not in best_channels
                         or speed < best_channels[norm_key][2]
