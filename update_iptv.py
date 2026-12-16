@@ -10,7 +10,7 @@ BASE_RAW = "https://raw." + "githubusercontent.com"
 
 
 
-SOURSE = [
+SOURCES = [
     f"{BASE_IO}/index.m3u",
     f"{BASE_IO}/languages/rus.m3u",
     f"{BASE_IO}/languages/ukr.m3u",
@@ -97,10 +97,10 @@ log_lines = []
 
 import requests
 
-def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
+def SORFE_UNIT(SOURCES_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
     """
     Получает список файлов .m3u и .m3u8 из репозитория GitHub 
-    и добавляет их прямые raw-ссылки (в виде простых строк) в список SOURSE.
+    и добавляет их прямые raw-ссылки (в виде простых строк) в список SOURCES.
     """
     if exclude_files is None:
         # Исключаем итоговые плейлисты самого скрипта, чтобы не зациклить сборку
@@ -114,9 +114,9 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", e
         data = response.json()
     except requests.RequestException as e:
         print(f"[Ошибка GitHub API] Не удалось получить список файлов из {owner}/{repo}: {e}")
-        return sourse_list
+        return SOURCES_list
 
-    # Так как в sourse_list лежат простые строки, делаем множество напрямую из списка
+    # Так как в SOURCES_list лежат простые строки, делаем множество напрямую из списка
     existing_sources = set(sourse_list)
     valid_extensions = (".m3u", ".m3u8")
 
@@ -132,16 +132,16 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", e
                 raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
-                    # Добавляем простую строку, как и остальные элементы в SOURSE
+                    # Добавляем простую строку, как и остальные элементы в SOURCES
                     sourse_list.append(raw_url)
                     existing_sources.add(raw_url)
 
     return sourse_list
 
 # --- Вызов и вывод ---
-SOURSE = SORFE_UNIT(SOURSE, exclude_files={"my_channels.m3u"})
+SOURCES = SORFE_UNIT(SOURCES, exclude_files={"my_channels.m3u"})
 
-for url in SOURSE:
+for url in SOURCES:
     print(url)
 
 
