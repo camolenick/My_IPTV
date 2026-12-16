@@ -94,12 +94,14 @@ LOG_FILE = "update.log"
 TIMEOUT = 4
 MAX_WORKERS = 25
 log_lines = []
-
-import requests
+# --- Вызов (проверьте, как именно у вас назван список: SOURCES или SOURSE) ---
+SOURCES = SORFE_UNIT(SOURCES, "camolenick","My_IPTV", "main", exclude_files={"my_channels.m3u"})
+for url in SOURCES:
+    print(url)
 
 def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
    
-    print (f"[GitHub] Добавление файлов из {owner}/{repo}")
+    print (f"Добавление файлов из {owner}/{repo}")
 
     """
     Получаеv список файлов .m3u и .m3u8 из репозитория GitHub" {} 
@@ -143,12 +145,6 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
 
     print(f"[GitHub] Добавлено файлов из {owner}/{repo}: {added_count}")
     return sources_list
-
-# --- Вызов (проверьте, как именно у вас назван список: SOURCES или SOURSE) ---
-SOURCES = SORFE_UNIT(SOURCES, "camolenick","My_IPTV", "main", exclude_files={"my_channels.m3u"})
-for url in SOURCES:
-    print(url)
-
 
 def log(msg):
     print(msg)
