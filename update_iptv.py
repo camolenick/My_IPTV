@@ -95,16 +95,17 @@ TIMEOUT = 4
 MAX_WORKERS = 25
 log_lines = []
 
-def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", default_lang="RU", exclude_files=None):
+import requests
+
+def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
     """
     Получает список файлов .m3u и .m3u8 из репозитория GitHub 
-    и добавляет их прямые raw-ссылки в список SOURSE.
+    и добавляет их прямые raw-ссылки (в виде простых строк) в список SOURSE.
     """
     if exclude_files is None:
         # Исключаем итоговые плейлисты самого скрипта, чтобы не зациклить сборку
         exclude_files = {"my_channels.m3u"}
 
-    # Исправленный адрес GitHub API (с точкой и слэшами)
     api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
     
     try:
@@ -115,7 +116,8 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", d
         print(f"[Ошибка GitHub API] Не удалось получить список файлов из {owner}/{repo}: {e}")
         return sourse_list
 
-    existing_sources = {item[0] for item in sourse_list}
+    # Так как в sourse_list лежат простые строки, делаем множество напрямую из списка
+    existing_sources = set(sourse_list)
     valid_extensions = (".m3u", ".m3u8")
 
     for item in data.get("tree", []):
@@ -127,27 +129,21 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", d
                 continue
 
             if file_name.lower().endswith(valid_extensions):
-                # Исправленная прямая ссылка на raw-файл (githubusercontent.com)
                 raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
-                    name_upper = file_name.upper()
-                    if "EN" in name_upper or "ENG" in name_upper:
-                        lang = "EN"
-                    elif "UA" in name_upper or "UKR" in name_upper:
-                        lang = "UA"
-                    elif "RU" in name_upper or "RUS" in name_upper:
-                        lang = "RU"
-                    else:
-                        lang = default_lang
-
-                    sourse_list.append((raw_url, lang))
+                    # Добавляем простую строку, как и остальные элементы в SOURSE
+                    sourse_list.append(raw_url)
                     existing_sources.add(raw_url)
 
     return sourse_list
 
-for url, lang in SOURSE:
-    print(f"[{lang}] {url}")
+# --- Вызов и вывод ---
+SOURSE = SORFE_UNIT(SOURSE, exclude_files={"my_channels.m3u"})
+
+for url in SOURSE:
+    print(url)
+
 
 def log(msg):
     print(msg)
