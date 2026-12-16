@@ -130,7 +130,7 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
 
             if file_name.lower().endswith(valid_extensions):
                 # 2. ПРАВИЛЬНАЯ прямая ссылка на raw-файл (githubusercontent.com)
-                raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
+                raw_url = f"https://githubusercontent.com/{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
                     sources_list.append(raw_url)
