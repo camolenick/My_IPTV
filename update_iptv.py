@@ -98,10 +98,14 @@ log_lines = []
 import requests
 
 def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
+   
+    print (f"[GitHub] Добавление файлов из {owner}/{repo}")
+
     """
-    Получает список файлов .m3u и .m3u8 из репозитория GitHub 
+    Получаеv список файлов .m3u и .m3u8 из репозитория GitHub" {} 
     и добавляет их прямые raw-ссылки в список.
     """
+    
     if exclude_files is None:
         exclude_files = {"my_channels.m3u"}
 
