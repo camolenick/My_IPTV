@@ -1,0 +1,161 @@
+#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ВСЕ ТВ 28.11.23 iptv.org.ua
+https://iptv.org.ua/wp-content/uploads/2022/01/Moyo-slayd33-shou.mp4
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",MEGA
+http://91.210.251.166:4559/udp/239.0.2.39:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",MEGA HD
+http://149.5.17.34:20041/play/a05k
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Трофей
+http://91.210.251.166:4853/udp/239.0.2.83:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Trofey
+http://149.5.17.34:20041/play/a06n
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Terra HD
+http://91.210.251.166:4860/udp/239.0.2.91:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Terra
+http://149.5.17.34:20041/play/a06m
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",TERRA KZ
+https://ucdn.beetv.kz/btv/live/hls/000008142.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Fauna
+http://149.5.17.34:20041/play/a06k
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Фауна
+http://91.210.251.166:4859/udp/239.0.2.90:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Наука UA
+http://91.210.251.166:4861/udp/239.0.2.92:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Nauka UA
+http://149.5.17.34:20041/play/a06l
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",НАУКА
+http://iptv.mega.net.ru:8888/Nauka_2_0/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Epoque
+http://91.210.251.166:4872/udp/239.0.2.97:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Televsesvit
+http://91.210.251.166:4868/udp/239.0.2.96:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Ocean TV
+http://iptv.mega.net.ru:8888/Ocean_TV/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Animal Planet HD
+http://91.196.39.252:4000/play/a01l
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ANIMAL PLANET
+https://ucdn.beetv.kz/btv/live/hls/000000216.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Viju Explore
+https://tbs01-edge17.itdc.ge/viasatexp/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Viasat Explore
+http://iptv.mega.net.ru:8888/Viasat_Explorer/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",VIASAT EXPLORE
+http://91.210.251.166:4891/udp/239.0.3.2:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Viju Nature
+https://tbs01-edge11.itdc.ge/viasatnat/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Viasat Nature
+http://iptv.mega.net.ru:8888/Viasat_Nature/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",VIASAT NATURE
+http://91.210.251.166:4892/udp/239.0.3.3:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",VIASAT HISTORY
+http://91.210.251.166:4890/udp/239.0.3.1:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Viasat History
+http://iptv.mega.net.ru:8888/Viasat_History/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",History HD
+https://ucdn.beetv.kz/btv/live/hls/000001000.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",History sd
+http://95.217.196.109:8081/russia/history/chunks.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",History 
+https://tbs01-edge11.itdc.ge/viasathist/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Viju History HD
+https://tbs01-edge17.itdc.ge/viasathist/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",H2 HD
+https://ucdn.beetv.kz/btv/live/hls/000002722.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",МОЯ ПЛАНЕТА
+https://ucdn.beetv.kz/btv/live/hls/000001049.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Моя планета
+http://46.151.151.245:10002/play/a0b5?iptv.org.ua
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",National Geographic 
+http://45.159.74.13:80/NationalGeographic/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",National Geographic HD
+https://ucdn.beetv.kz/btv/live/hls/000000034.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Nat Geo Wild HD
+https://ucdn.beetv.kz/btv/live/hls/000004474.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Nat Geo Wild
+http://45.159.74.13:80/NatGeoWild/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Discovery Channel HD
+https://ucdn.beetv.kz/btv/live/hls/000001496.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Discovery Channel 
+http://91.196.39.252:4000/play/a007
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Discovery Science HD
+http://91.196.39.252:4000/play/a008
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ" ,ID DISCOVERY
+http://45.159.74.14:80/InvestigationDiscovery/tracks-v1a2/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ЗОО ТВ
+http://91.196.39.252:4000/play/a01n
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ЗООПАРК
+https://ucdn.beetv.kz/btv/live/hls/000000260.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ДОМАШНИЕ ЖИВОТНЫЕ
+https://ucdn.beetv.kz/btv/live/hls/000000146.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Наука
+http://91.196.39.252:4000/play/a01m
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ" ,ТСВ
+https://iptv-hls.idc.md/hls/2/live2.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",HDL
+https://tbs01-edge11.itdc.ge/hdlife/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Da Vinci
+https://tbs01-edge17.itdc.ge/davinci/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",DA VINCI
+https://ucdn.beetv.kz/btv/live/hls/000000333.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ЖИВАЯ ПРИРОДА
+https://ucdn.beetv.kz/btv/live/hls/000001187.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Поехали!
+https://ucdn.beetv.kz/btv/live/hls/000002991.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Рибалка ТВ
+http://91.210.251.166:4582/udp/239.0.2.104:4000
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ОХОТА И РЫБАЛКА
+http://91.220.135.165:81/45/tracks-v1a1v1/playlist.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Рыбалка и охота
+https://ucdn.beetv.kz/btv/live/hls/000002510.m3u8?token=iptv.org.ua
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Охота и рыбалка
+http://45.144.31.195:8007/playlist.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Охотник и рыболов HD
+https://ucdn.beetv.kz/btv/live/hls/000000608.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Охотник и рыболов
+http://91.196.39.252:4000/play/a01p
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ДИАЛОГИ О РЫБАЛКЕ
+http://176.107.250.4:8001/ch162
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ДИКИЙ
+http://95.217.196.109:8081/russia/dikiy/chunks.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Усадьба
+http://94.230.240.17:8080/usadba/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Загородная жизнь
+http://91.196.39.252:4000/play/a01r
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",TLC HD
+http://91.196.39.252:4000/play/a01q
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",RTG HD
+http://176.107.250.4:8002/ch77
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",RTG TV
+http://31.40.155.227:9595/play/rtg_sd
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Docubox HD
+rtmp://93.189.60.202//968
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ГЛАЗАМИ ТУРИСТА
+https://ucdn.beetv.kz/btv/live/hls/000001414.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Приключения HD
+https://ucdn.beetv.kz/btv/live/hls/000000277.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Астролог ТВ
+http://api.alpaca.t62a.com/hls/9113/stream0.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",АВТО ПЛЮС
+http://iptv.mega.net.ru:8888/Avto_Plus/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",АВТО 24
+http://iptv.mega.net.ru:8888/Avto24/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",ТЕХНО 24
+https://ucdn.beetv.kz/btv/live/hls/000000008.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Motorvision TV 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",GALAXY
+https://ucdn.beetv.kz/btv/live/hls/000000332.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Galaxy TV
+http://iptv.mega.net.ru:8888/Galaxy_TV/index.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Galaxy HD
+http://195.191.208.80:80/jwt/2e1072857bfd77c6959e9674455f0217d6105966-5633-0-24h2596517-5-1566361760-1638023871--WzoOwDjTFRZAEH5QXdu4sSvveDi2ToA5nUq3oZcY0I4-0
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Первый космический
+https://ucdn.beetv.kz/btv/live/hls/000001220.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Nasa TV
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master_2000.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Большой чемодан
+http://api.alpaca.t62a.com/hls/9115/stream0.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",БОБЕР
+https://ucdn.beetv.kz/btv/live/hls/000001478.m3u8
+#EXTINF:-1 group-title="ПОЗНАВАТЕЛЬНЫЕ",Love Nature 4k
+https://d18dyiwu97wm6q.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/LoveNature4K2-prod/playlist.m3u8

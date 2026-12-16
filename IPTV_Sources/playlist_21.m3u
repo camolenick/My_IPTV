@@ -1,0 +1,127 @@
+#EXTM3U url-tvg=https://triolan.tv/dwnlds/epg/xmltv.zip x-tvg-url=https://triolan.tv/dwnlds/epg/xmltv.xml url-epg=https://triolan.tv/dwnlds/epg/xmltv.xml m3uautoload=1 cache=0 deinterlace=1 tvg-shift=0 groups="Все каналы|HDTV|Детский|Музыка|Новости|Обще-развлекательный|Познавательный|Развлечение|Разное|Фильмы|Радио|Религия|Для женщин|Для мужчин|Спорт"
+#EXTINF:0 tvg-name="24 канал HD" channel-id="1348" tvg-logo="http://www.vsetv.com/pic/channel_logos/1348.gif" aspect-ratio=16:9 groups="Все каналы|Новости",24 канал HD
+http://solar.triolan.com.ua:8888/udp/238.0.1.120:1234
+#EXTINF:0 tvg-name="5 канал" channel-id="363" tvg-logo="http://www.vsetv.com/pic/channel_logos/363.gif" aspect-ratio=16:9 groups="Все каналы|Новости",5 канал
+http://solar.triolan.com.ua:8888/udp/238.0.0.6:1234
+#EXTINF:0 tvg-name="8 канал (Украина)" channel-id="431" tvg-logo="http://www.vsetv.com/pic/channel_logos/431.gif" aspect-ratio=16:9 groups="Все каналы|Новости",8 канал HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.35:1234
+#EXTINF:0 tvg-name="ATR" channel-id="1352" tvg-logo="http://www.vsetv.com/pic/channel_logos/1352.gif" aspect-ratio=16:9 groups="Все каналы|Новости",ATR HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.18:1234
+#EXTINF:0 tvg-name="DW English" channel-id="84" tvg-logo="http://www.vsetv.com/pic/channel_logos/84.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Deutsche Welle HD
+http://solar.triolan.com.ua:8888/udp/238.0.1.41:1234
+#EXTINF:0 tvg-name="EWTN Украина" channel-id="844" tvg-logo="http://www.vsetv.com/pic/channel_logos/844.gif" aspect-ratio=16:9 groups="Все каналы|Религия",EWTN
+http://solar.triolan.com.ua:8888/udp/238.0.16.99:1234
+#EXTINF:0 tvg-name="France 24 English" channel-id="486" tvg-logo="http://www.vsetv.com/pic/channel_logos/486.gif" aspect-ratio=16:9 groups="Все каналы|Разное",France 24 Eng HD
+http://solar.triolan.com.ua:8888/udp/238.0.1.56:1234
+#EXTINF:0 tvg-name="France 24 Francais" channel-id="811" tvg-logo="http://www.vsetv.com/pic/channel_logos/811.gif" aspect-ratio=16:9 groups="Все каналы|Разное",France 24 Fra HD
+http://solar.triolan.com.ua:8888/udp/238.0.1.47:1234
+#EXTINF:0 tvg-name="France 24 Arabian" channel-id="1448" tvg-logo="http://www.vsetv.com/pic/channel_logos/1448.gif" aspect-ratio=16:9 groups="Все каналы|Разное",France 24 Ara
+http://solar.triolan.com.ua:8888/udp/238.0.1.245:1234
+#EXTINF:0 tvg-name="Lale" channel-id="912" tvg-logo="http://www.vsetv.com/pic/channel_logos/912.gif" aspect-ratio=16:9 groups="Все каналы|Детский",Lale
+http://solar.triolan.com.ua:8888/udp/238.0.0.109:1234
+#EXTINF:0 tvg-name="Milady Television" channel-id="1129" tvg-logo="http://www.vsetv.com/pic/channel_logos/1129.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Mi Lady
+http://solar.triolan.com.ua:8888/udp/238.0.0.198:1234
+#EXTINF:0 tvg-name="Provence" channel-id="1576" tvg-logo="http://www.vsetv.com/pic/channel_logos/1576.gif" aspect-ratio=16:9 groups="Все каналы|Для женщин",Provence
+http://solar.triolan.com.ua:8888/udp/238.0.16.21:1234
+#EXTINF:0 tvg-name="Triolan BIZ" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/triolan-biz.png" aspect-ratio=16:9 groups="Все каналы|Разное",Triolan BIZ
+http://solar.triolan.com.ua:8888/udp/238.0.1.2:1234
+#EXTINF:0 tvg-name="Triolan INFO" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/triolan-info.png" aspect-ratio=16:9 groups="Все каналы|Разное",Triolan INFO
+http://solar.triolan.com.ua:8888/udp/238.0.1.39:1234
+#EXTINF:0 tvg-name="Суспільне Спорт" channel-id="1953" tvg-logo="http://www.vsetv.com/pic/channel_logos/1953.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Спорт HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.75:1234
+#EXTINF:0 tvg-name="Суспільне Крим" channel-id="828" tvg-logo="http://www.vsetv.com/pic/channel_logos/828.gif" aspect-ratio=16:9 groups="Все каналы|Обще-развлекательный",Суспільне Крим HD
+http://solar.triolan.com.ua:8888/udp/238.0.16.45:1234
+#EXTINF:0 tvg-name="Суспільне Культура" channel-id="494" tvg-logo="http://www.vsetv.com/pic/channel_logos/494.gif" aspect-ratio=16:9 groups="Все каналы|Познавательный",Суспільне Культура HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.168:1234
+#EXTINF:0 tvg-name="Перший" channel-id="1250" tvg-logo="http://www.vsetv.com/pic/channel_logos/1250.gif" aspect-ratio=16:9 groups="Все каналы|Обще-развлекательный",Суспільне Перший HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.65:1234
+#EXTINF:0 tvg-name="Radio Promin" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/radpro.png" aspect-ratio=16:9 groups="Все каналы|Радио",Radio Promin
+http://solar.triolan.com.ua:8888/udp/238.0.16.4:1234
+#EXTINF:0 tvg-name="UR-1" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/ur1.jpg" aspect-ratio=16:9 groups="Все каналы|Радио",UR-1
+http://solar.triolan.com.ua:8888/udp/238.0.16.3:1234
+#EXTINF:0 tvg-name="UR-3" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/ur3.png" aspect-ratio=16:9 groups="Все каналы|Радио",UR-3
+http://solar.triolan.com.ua:8888/udp/238.0.16.5:1234
+#EXTINF:0 tvg-name="Апостроф TV" channel-id="1532" tvg-logo="http://www.vsetv.com/pic/channel_logos/1532.gif" aspect-ratio=16:9 groups="Все каналы|Новости",Апостроф TV HD
+http://solar.triolan.com.ua:8888/udp/238.0.16.15:1234
+#EXTINF:0 tvg-name="Новини.LIVE HD" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/novlive.jpg" aspect-ratio=16:9 groups="Все каналы|Новости",Новини.LIVE HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.134:1234
+#EXTINF:0 tvg-name="ОТБ "Галичина"" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/gal.jpg" aspect-ratio=16:9 groups="Все каналы|Новости",Галичина
+http://solar.triolan.com.ua:8888/udp/238.0.0.48:1234
+#EXTINF:0 tvg-name="Еспресо TV HD" channel-id="1154" tvg-logo="http://www.vsetv.com/pic/channel_logos/1154.gif" aspect-ratio=16:9 groups="Все каналы|Новости",Еспресо TV HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.38:1234
+#EXTINF:0 tvg-name="Караван ТВ" channel-id="1256" tvg-logo="http://www.vsetv.com/pic/channel_logos/1256.gif" aspect-ratio=16:9 groups="Все каналы|Для женщин",Караван ТВ
+http://solar.triolan.com.ua:8888/udp/238.0.16.20:1234
+#EXTINF:0 tvg-name="Надия" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/nadiya.png" aspect-ratio=16:9 groups="Все каналы|Разное",Надiя
+http://solar.triolan.com.ua:8888/udp/238.0.0.240:1234
+#EXTINF:0 tvg-name="Настоящее время" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/nast_vrem.png" aspect-ratio=16:9 groups="Все каналы|Новости",Настоящее время HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.254:1234
+#EXTINF:0 tvg-name="Натали" channel-id="1307" tvg-logo="http://www.vsetv.com/pic/channel_logos/1307.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Наталі
+http://solar.triolan.com.ua:8888/udp/238.0.16.27:1234
+#EXTINF:0 tvg-name="НТА" channel-id="669" tvg-logo="http://www.vsetv.com/pic/channel_logos/669.gif" aspect-ratio=16:9 groups="Все каналы|Новости",NTA
+http://solar.triolan.com.ua:8888/udp/238.0.0.60:1234
+#EXTINF:0 tvg-name="Перший Західний" channel-id="920" tvg-logo="http://www.vsetv.com/pic/channel_logos/920.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Перший західний
+http://solar.triolan.com.ua:8888/udp/238.0.1.29:1234
+#EXTINF:0 tvg-name="Прямой HD" channel-id="822" tvg-logo="http://www.vsetv.com/pic/channel_logos/822.gif" aspect-ratio=16:9 groups="Все каналы|Обще-развлекательный",Прямий HD
+http://solar.triolan.com.ua:8888/udp/238.0.16.1:1234
+#EXTINF:0 tvg-name="Рада" channel-id="824" tvg-logo="http://www.vsetv.com/pic/channel_logos/824.gif" aspect-ratio=16:9 groups="Все каналы|Новости",Рада HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.66:1234
+#EXTINF:0 tvg-name="Сварожичи" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/svaro.png" aspect-ratio=16:9 groups="Все каналы|Разное",Сварожичи
+http://solar.triolan.com.ua:8888/udp/238.0.0.76:1234
+#EXTINF:0 tvg-name="Сонце" channel-id="875" tvg-logo="http://www.vsetv.com/pic/channel_logos/875.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Сонце
+http://solar.triolan.com.ua:8888/udp/238.0.0.243:1234
+#EXTINF:0 tvg-name="Lux TV" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/Lux_TV_2.png" aspect-ratio=16:9 groups="Все каналы|Развлечение",Lux TV HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.59:1234
+#EXTINF:0 tvg-name="Сфера ТВ" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3967.jpg" aspect-ratio=16:9 groups="Все каналы|Обще-развлекательный",Сфера ТВ
+http://solar.triolan.com.ua:8888/udp/238.0.0.122:1234
+#EXTINF:0 tvg-name="Телевсесвит HD" channel-id="1270" tvg-logo="http://www.vsetv.com/pic/channel_logos/1270.gif" aspect-ratio=16:9 groups="Все каналы|Обще-развлекательный",Телевсесвіт HD
+http://solar.triolan.com.ua:8888/udp/238.0.0.133:1234
+#EXTINF:0 tvg-name="Капучино TV" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/0615.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",Капучино TV HD
+http://solar.triolan.com.ua:8888/udp/238.0.16.44:1234
+#EXTINF:0 tvg-name="11 канал" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3971.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",11 канал
+http://solar.triolan.com.ua:8888/udp/238.0.66.23:1234
+#EXTINF:0 tvg-name="7 канал (Одесса)" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/7od.png" aspect-ratio=16:9 groups="Все каналы|Разное",7
+http://solar.triolan.com.ua:8888/udp/238.0.65.125:1234
+#EXTINF:0 tvg-name="7 канал" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3668.jpg" aspect-ratio=16:9 groups="Все каналы|Новости",7 канал
+http://solar.triolan.com.ua:8888/udp/238.0.57.170:1234
+#EXTINF:0 tvg-name="ITV" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3972.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",ITV
+http://solar.triolan.com.ua:8888/udp/238.0.62.153:1234
+#EXTINF:0 tvg-name="Відікон" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3976.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",Відікон
+http://solar.triolan.com.ua:8888/udp/238.0.63.71:1234
+#EXTINF:0 tvg-name="Град" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/grad.png" aspect-ratio=16:9 groups="Все каналы|Разное",Град
+http://solar.triolan.com.ua:8888/udp/238.0.65.129:1234
+#EXTINF:0 tvg-name="ДніпроTV" channel-id="1435" tvg-logo="http://www.vsetv.com/pic/channel_logos/1435.gif" aspect-ratio=16:9 groups="Все каналы|Новости",ДніпроTV
+http://solar.triolan.com.ua:8888/udp/238.0.66.140:1234
+#EXTINF:0 tvg-name="Думская.TV" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/dumsk.png" aspect-ratio=16:9 groups="Все каналы|Новости",Думская.TV
+http://solar.triolan.com.ua:8888/udp/238.0.65.132:1234
+#EXTINF:0 tvg-name="ИРТ" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3980.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",ИРТ
+http://solar.triolan.com.ua:8888/udp/238.0.66.30:1234
+#EXTINF:0 tvg-name="ИРТ Полтава" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3969.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",ИРТ Полтава
+http://solar.triolan.com.ua:8888/udp/238.0.0.217:1234
+#EXTINF:0 tvg-name="Місто+" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3970.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",Місто+
+http://solar.triolan.com.ua:8888/udp/238.0.0.218:1234
+#EXTINF:0 tvg-name="МТМ" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3679.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",МТМ
+http://solar.triolan.com.ua:8888/udp/238.0.64.86:1234
+#EXTINF:0 tvg-name="НБМ" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/nbm.png" aspect-ratio=16:9 groups="Все каналы|Разное",НБМ
+http://solar.triolan.com.ua:8888/udp/238.0.64.88:1234
+#EXTINF:0 tvg-name="ОТВ" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/0164.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",ОТВ
+http://solar.triolan.com.ua:8888/udp/238.0.66.31:1234
+#EXTINF:0 tvg-name="Рівне-1" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3964.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",Рівне-1
+http://solar.triolan.com.ua:8888/udp/238.0.62.150:1234
+#EXTINF:0 tvg-name="D1" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/3966.jpg" aspect-ratio=16:9 groups="Все каналы|Разное",D1
+http://solar.triolan.com.ua:8888/udp/238.0.66.232:1234
+#EXTINF:0 tvg-name="Суспільне Дніпро" channel-id="380" tvg-logo="http://www.vsetv.com/pic/channel_logos/380.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Дніпро
+http://solar.triolan.com.ua:8888/udp/238.0.66.27:1234
+#EXTINF:0 tvg-name="Суспільне Запоріжжя" channel-id="" tvg-logo="" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Запоріжжя
+http://solar.triolan.com.ua:8888/udp/238.0.64.81:1234
+#EXTINF:0 tvg-name="Суспільне Київ" channel-id="466" tvg-logo="http://www.vsetv.com/pic/channel_logos/466.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Київ
+http://solar.triolan.com.ua:8888/udp/238.0.0.113:1234
+#EXTINF:0 tvg-name="Суспільне Одеса" channel-id="1329" tvg-logo="http://www.vsetv.com/pic/channel_logos/1329.gif" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Одеса
+http://solar.triolan.com.ua:8888/udp/238.0.0.121:1234
+#EXTINF:0 tvg-name="Суспільне Полтава" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/susppoltava.png" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Полтава
+http://solar.triolan.com.ua:8888/udp/238.0.0.231:1234
+#EXTINF:0 tvg-name="Суспільне Рівне" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/susprivne.png" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Рівне
+http://solar.triolan.com.ua:8888/udp/238.0.62.151:1234
+#EXTINF:0 tvg-name="Суспільне Суми" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/suspsymu.png" aspect-ratio=16:9 groups="Все каналы|Новости",Суспільне Суми
+http://solar.triolan.com.ua:8888/udp/238.0.63.74:1234
+#EXTINF:0 tvg-name="Суспільне Харкiв" channel-id="" tvg-logo="https://triolan.tv/dwnlds/img/susphark.png" aspect-ratio=16:9 groups="Все каналы|Разное",Суспільне Харкiв
+http://solar.triolan.com.ua:8888/udp/238.0.0.85:1234
