@@ -99,18 +99,19 @@ def log(msg):
     print(msg)
     log_lines.append(msg)
 
-import requests
-
-def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
+def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", folder="sources", exclude_files=None):
     """
-    Получает список файлов .m3u и .m3u8 из репозитория GitHub через API
-    и добавляет их прямые raw-ссылки в список SOURCES.
+    Получает список файлов .m3u и .m3u8 строго из указанной папки (folder)
+    в репозитории GitHub и добавляет их прямые raw-ссылки в список SOURCES.
     """
     if exclude_files is None:
-        exclude_files = {"my_channels.m3u"}
+        exclude_files = set()
 
     api_host = "api." + "github.com"
     raw_host = "raw." + "githubusercontent.com"
+
+    # Нормализуем префикс папки (например, "sources/")
+    folder_prefix = folder.strip("/") + "/" if folder else ""
 
     api_url = f"https://{api_host}/repos/{owner}/{repo}/git/trees/{branch}?recursive=1"
     
@@ -129,6 +130,11 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
     for item in data.get("tree", []):
         if item.get("type") == "blob":
             file_path = item.get("path", "")
+
+            # Проверяем, что файл лежит строго внутри нужной папки (например, "sources/...")
+            if folder_prefix and not file_path.startswith(folder_prefix):
+                continue
+
             file_name = file_path.split("/")[-1]
 
             if file_name in exclude_files:
@@ -142,32 +148,10 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
                     existing_sources.add(raw_url)
                     added_count += 1
 
-    log(f"[GitHub] Добавлено файлов из {owner}/{repo}: {added_count}")
+    log(f"[GitHub] Добавлено файлов из {owner}/{repo}/{folder_prefix}: {added_count}")
     return sources_list
 
 
-def clean_display_title(raw_title, lang="RU"):
-    """Очищает отображаемое название канала для точного распознавания EPG в плеере."""
-    title = raw_title.strip()
-    # Убираем префиксы стран/провайдеров в начале: "RU: ", "UA | ", "[RU] "
-    title = re.sub(
-        r"^(\[?[A-Z]{2,3}\]?\s*[:|\-]\s*)", "", title, flags=re.IGNORECASE
-    )
-    # Убираем любые пометки в квадратных и круглых скобках: [1080p], (Geo-blocked), [Not 24/7]
-    title = re.sub(r"\s*[\[\(][^\]\)]*[\]\)]", "", title)
-    # Убираем технические хвосты качества и региона в конце названия
-    title = re.sub(
-        r"\s+\b(hd|fhd|uhd|4k|sd|hq|orig|original|ru|ua|by|kz)\b$",
-        "",
-        title,
-        flags=re.IGNORECASE,
-    )
-    # Схлопываем двойные пробелы
-    title = re.sub(r"\s{2,}", " ", title).strip()
-    base_name = re.sub(r"\s{2,}", " ", title).strip() or raw_title.strip()
-    if lang == "EN":
-        return f"{base_name} (EN)"
-    return base_name
 
 
 
