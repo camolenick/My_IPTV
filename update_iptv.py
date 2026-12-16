@@ -106,8 +106,8 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
         exclude_files = {"my_channels.m3u"}
 
     # 1. ПРАВИЛЬНЫЙ адрес GitHub API (обратите внимание на github.com)
-    api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
-    
+    # api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
+    api_url = f"https://github.com/{owner}/{repo}/git/trees/{branch}?recursive=1"
     try:
         response = requests.get(api_url, timeout=15)
         response.raise_for_status()
