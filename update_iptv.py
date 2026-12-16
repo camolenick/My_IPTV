@@ -320,7 +320,7 @@ def main():
     log(f"=== Запуск обновления: {now_utc} UTC ===")
     SORFE_UNIT(SOURCES, exclude_files={"my_channels.m3u"})
     for url in SOURCES:
-    print(url)
+        print(url)
     candidates = parse_playlists(SOURCES)
     log(f"Найдено кандидатов: {len(candidates)}")
 
