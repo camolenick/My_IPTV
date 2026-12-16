@@ -141,7 +141,7 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
     return sources_list
 
 # --- Вызов (проверьте, как именно у вас назван список: SOURCES или SOURSE) ---
-SOURCES = SORFE_UNIT(SOURCES, exclude_files={"my_channels.m3u"})
+SOURCES = SORFE_UNIT(SOURCES, "camolenick","My_IPTV", "main", exclude_files={"my_channels.m3u"})
 for url in SOURCES:
     print(url)
 
