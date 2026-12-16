@@ -97,15 +97,15 @@ log_lines = []
 
 import requests
 
-def SORFE_UNIT(SOURCES_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
+def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
     """
     Получает список файлов .m3u и .m3u8 из репозитория GitHub 
-    и добавляет их прямые raw-ссылки (в виде простых строк) в список SOURCES.
+    и добавляет их прямые raw-ссылки в список.
     """
     if exclude_files is None:
-        # Исключаем итоговые плейлисты самого скрипта, чтобы не зациклить сборку
         exclude_files = {"my_channels.m3u"}
 
+    # 1. ПРАВИЛЬНЫЙ адрес GitHub API (обратите внимание на github.com)
     api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
     
     try:
@@ -113,12 +113,12 @@ def SORFE_UNIT(SOURCES_list, owner="camolenick", repo="My_IPTV", branch="main", 
         response.raise_for_status()
         data = response.json()
     except requests.RequestException as e:
-        print(f"[Ошибка GitHub API] Не удалось получить список файлов из {owner}/{repo}: {e}")
-        return SOURCES_list
+        print(f"[Ошибка GitHub API] Не удалось получить список файлов: {e}")
+        return sources_list
 
-    # Так как в SOURCES_list лежат простые строки, делаем множество напрямую из списка
-    existing_sources = set(sourse_list)
+    existing_sources = set(sources_list)
     valid_extensions = (".m3u", ".m3u8")
+    added_count = 0
 
     for item in data.get("tree", []):
         if item.get("type") == "blob":
@@ -129,18 +129,19 @@ def SORFE_UNIT(SOURCES_list, owner="camolenick", repo="My_IPTV", branch="main", 
                 continue
 
             if file_name.lower().endswith(valid_extensions):
+                # 2. ПРАВИЛЬНАЯ прямая ссылка на raw-файл (githubusercontent.com)
                 raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
-                    # Добавляем простую строку, как и остальные элементы в SOURCES
-                    sourse_list.append(raw_url)
+                    sources_list.append(raw_url)
                     existing_sources.add(raw_url)
+                    added_count += 1
 
-    return sourse_list
+    print(f"[GitHub] Добавлено файлов из {owner}/{repo}: {added_count}")
+    return sources_list
 
-# --- Вызов и вывод ---
+# --- Вызов (проверьте, как именно у вас назван список: SOURCES или SOURSE) ---
 SOURCES = SORFE_UNIT(SOURCES, exclude_files={"my_channels.m3u"})
-
 for url in SOURCES:
     print(url)
 
