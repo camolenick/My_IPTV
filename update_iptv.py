@@ -148,14 +148,8 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", d
 
     return sourse_list
 
-
-# --- Пример использования ---
-SOURSE = [
-    ("https://example.com", "RU"),
-]
-
 # Дополняем список файлами из репозитория camolenick/My_IPTV
-SOURSE = SORFE_UNIT(SOURSE, exclude_files={"my_channels.m3u", "2067_First.m3u"})
+SOURSE = SORFE_UNIT(SOURSE, exclude_files={"my_channels.m3u"})
 
 for url, lang in SOURSE:
     print(f"[{lang}] {url}")
