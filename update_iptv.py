@@ -99,7 +99,7 @@ def log(msg):
     print(msg)
     log_lines.append(msg)
 
-def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", folder="sources", exclude_files=None):
+def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", folder="IPTV_Sources", exclude_files=None):
     """
     Получает список файлов .m3u и .m3u8 строго из указанной папки (folder)
     в репозитории GitHub и добавляет их прямые raw-ссылки в список SOURCES.
