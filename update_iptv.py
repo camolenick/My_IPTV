@@ -319,8 +319,6 @@ def main():
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     log(f"=== Запуск обновления: {now_utc} UTC ===")
     SORFE_UNIT(SOURCES, exclude_files={"my_channels.m3u"})
-    for url in SOURCES:
-        print(url)
     candidates = parse_playlists(SOURCES)
     log(f"Найдено кандидатов: {len(candidates)}")
 
