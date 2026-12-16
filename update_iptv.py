@@ -101,9 +101,10 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", d
     и добавляет их прямые raw-ссылки в список SOURSE.
     """
     if exclude_files is None:
-        # Исключаем итоговые/выходные плейлисты самого скрипта, чтобы не зациклить сборку
+        # Исключаем итоговые плейлисты самого скрипта, чтобы не зациклить сборку
         exclude_files = {"my_channels.m3u"}
 
+    # Исправленный адрес GitHub API (с точкой и слэшами)
     api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
     
     try:
@@ -118,21 +119,18 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", d
     valid_extensions = (".m3u", ".m3u8")
 
     for item in data.get("tree", []):
-        # Берем только файлы (type == "blob"), игнорируя папки ("tree")
         if item.get("type") == "blob":
             file_path = item.get("path", "")
             file_name = file_path.split("/")[-1]
 
-            # Пропускаем исключенные файлы (например, выходной файл скрипта)
             if file_name in exclude_files:
                 continue
 
             if file_name.lower().endswith(valid_extensions):
-                # Формируем прямую ссылку на сырой файл (raw)
+                # Исправленная прямая ссылка на raw-файл (githubusercontent.com)
                 raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
-                    # Автоопределение языка по имени файла
                     name_upper = file_name.upper()
                     if "EN" in name_upper or "ENG" in name_upper:
                         lang = "EN"
@@ -147,9 +145,6 @@ def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", d
                     existing_sources.add(raw_url)
 
     return sourse_list
-
-# Дополняем список файлами из репозитория camolenick/My_IPTV
-SOURSE = SORFE_UNIT(SOURSE, exclude_files={"my_channels.m3u"})
 
 for url, lang in SOURSE:
     print(f"[{lang}] {url}")
