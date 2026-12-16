@@ -99,6 +99,25 @@ def log(msg):
     print(msg)
     log_lines.append(msg)
 
+import re
+
+def clean_display_title(raw_title, lang):
+    """
+    Очищает название канала: убирает метки (RU) и (UA), 
+    но сохраняет (EN) для английских каналов.
+    """
+    title = str(raw_title).strip()
+    
+    # Удаляем метки (RU) и (UA) в любом регистре с лишними пробелами вокруг
+    title = re.sub(r'\s*\((?:RU|UA)\)\s*', ' ', title, flags=re.IGNORECASE).strip()
+    
+    # Если канал английский, гарантируем наличие метки (EN)
+    if str(lang).upper() == "EN" and "(EN)" not in title.upper():
+        title = f"{title} (EN)"
+        
+    return title
+
+
 def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", folder="IPTV_Sources", exclude_files=None):
     """
     Получает список файлов .m3u и .m3u8 строго из указанной папки (folder)
