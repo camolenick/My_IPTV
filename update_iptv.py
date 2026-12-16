@@ -94,32 +94,27 @@ LOG_FILE = "update.log"
 TIMEOUT = 4
 MAX_WORKERS = 25
 log_lines = []
-# --- Вызов (проверьте, как именно у вас назван список: SOURCES или SOURSE) ---
-SOURCES = SORFE_UNIT(SOURCES, "camolenick","My_IPTV", "main", exclude_files={"my_channels.m3u"})
+
 for url in SOURCES:
     print(url)
 
-def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
-   
-    print (f"Добавление файлов из {owner}/{repo}")
+def log(msg):
+    print(msg)
+    log_lines.append(msg)
+import requests
 
-    """
-    Получаеv список файлов .m3u и .m3u8 из репозитория GitHub" {} 
-    и добавляет их прямые raw-ссылки в список.
-    """
-    
+def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
     if exclude_files is None:
         exclude_files = {"my_channels.m3u"}
 
-    # 1. ПРАВИЛЬНЫЙ адрес GitHub API (обратите внимание на github.com)
-    # api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
-    api_url = f"https://github.com/{owner}/{repo}/blob/{branch}?recursive=1"
+    api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
+    
     try:
         response = requests.get(api_url, timeout=15)
         response.raise_for_status()
         data = response.json()
     except requests.RequestException as e:
-        print(f"[Ошибка GitHub API] Не удалось получить список файлов: {e}")
+        log(f"[Ошибка GitHub API] Не удалось получить список файлов: {e}")
         return sources_list
 
     existing_sources = set(sources_list)
@@ -135,20 +130,17 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
                 continue
 
             if file_name.lower().endswith(valid_extensions):
-                # 2. ПРАВИЛЬНАЯ прямая ссылка на raw-файл (githubusercontent.com)
-                raw_url = f"https://githubusercontent.com/{owner}/{repo}/{branch}/{file_path}"
+                raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
                     sources_list.append(raw_url)
                     existing_sources.add(raw_url)
                     added_count += 1
 
-    print(f"[GitHub] Добавлено файлов из {owner}/{repo}: {added_count}")
+    log(f"[GitHub] Добавлено файлов из {owner}/{repo}: {added_count}")
     return sources_list
 
-def log(msg):
-    print(msg)
-    log_lines.append(msg)
+
 
 
 def clean_display_title(raw_title, lang="RU"):
@@ -328,7 +320,7 @@ def check_stream_speed(item):
 def main():
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     log(f"=== Запуск обновления: {now_utc} UTC ===")
-
+    SOURCES = SORFE_UNIT(SOURCES, exclude_files={"my_channels.m3u"})
     candidates = parse_playlists(SOURCES)
     log(f"Найдено кандидатов: {len(candidates)}")
 
