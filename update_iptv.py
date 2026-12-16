@@ -10,7 +10,7 @@ BASE_RAW = "https://raw." + "githubusercontent.com"
 
 
 
-SOURCES = [
+SOURSE = [
     f"{BASE_IO}/index.m3u",
     f"{BASE_IO}/languages/rus.m3u",
     f"{BASE_IO}/languages/ukr.m3u",
