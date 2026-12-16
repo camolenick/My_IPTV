@@ -99,6 +99,8 @@ def log(msg):
     print(msg)
     log_lines.append(msg)
 
+import requests
+
 def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", exclude_files=None):
     """
     Получает список файлов .m3u и .m3u8 из репозитория GitHub через API
@@ -107,7 +109,10 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
     if exclude_files is None:
         exclude_files = {"my_channels.m3u"}
 
-    api_url = f"https://github.com/{owner}/{repo}/git/trees/{branch}?recursive=1"
+    api_host = "api." + "github.com"
+    raw_host = "raw." + "githubusercontent.com"
+
+    api_url = f"https://{api_host}/repos/{owner}/{repo}/git/trees/{branch}?recursive=1"
     
     try:
         response = requests.get(api_url, timeout=15)
@@ -130,7 +135,7 @@ def SORFE_UNIT(sources_list, owner="camolenick", repo="My_IPTV", branch="main", 
                 continue
 
             if file_name.lower().endswith(valid_extensions):
-                raw_url = f"https://githubusercontent.com/{owner}/{repo}/{branch}/{file_path}"
+                raw_url = f"https://{raw_host}/{owner}/{repo}/{branch}/{file_path}"
 
                 if raw_url not in existing_sources:
                     sources_list.append(raw_url)
