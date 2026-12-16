@@ -11,11 +11,6 @@ BASE_RAW = "https://raw." + "githubusercontent.com"
 
 
 SOURCES = [
-    "261212_1165_Full",
-    "3453_filtered_playlist.m3u",
-    "2965_filtered_playlist.m3u",
-    "1102_filtered_playlist.m3u",
-    "2067_First.m3u",
     f"{BASE_IO}/index.m3u",
     f"{BASE_IO}/languages/rus.m3u",
     f"{BASE_IO}/languages/ukr.m3u",
@@ -98,9 +93,72 @@ OUTPUT_FILE = "my_channels.m3u"
 LOG_FILE = "update.log"
 TIMEOUT = 4
 MAX_WORKERS = 25
-
 log_lines = []
 
+def SORFE_UNIT(sourse_list, owner="camolenick", repo="My_IPTV", branch="main", default_lang="RU", exclude_files=None):
+    """
+    Получает список файлов .m3u и .m3u8 из репозитория GitHub 
+    и добавляет их прямые raw-ссылки в список SOURSE.
+    """
+    if exclude_files is None:
+        # Исключаем итоговые/выходные плейлисты самого скрипта, чтобы не зациклить сборку
+        exclude_files = {"my_channels.m3u"}
+
+    api_url = f"https://github.com{owner}/{repo}/git/trees/{branch}?recursive=1"
+    
+    try:
+        response = requests.get(api_url, timeout=15)
+        response.raise_for_status()
+        data = response.json()
+    except requests.RequestException as e:
+        print(f"[Ошибка GitHub API] Не удалось получить список файлов из {owner}/{repo}: {e}")
+        return sourse_list
+
+    existing_sources = {item[0] for item in sourse_list}
+    valid_extensions = (".m3u", ".m3u8")
+
+    for item in data.get("tree", []):
+        # Берем только файлы (type == "blob"), игнорируя папки ("tree")
+        if item.get("type") == "blob":
+            file_path = item.get("path", "")
+            file_name = file_path.split("/")[-1]
+
+            # Пропускаем исключенные файлы (например, выходной файл скрипта)
+            if file_name in exclude_files:
+                continue
+
+            if file_name.lower().endswith(valid_extensions):
+                # Формируем прямую ссылку на сырой файл (raw)
+                raw_url = f"https://githubusercontent.com{owner}/{repo}/{branch}/{file_path}"
+
+                if raw_url not in existing_sources:
+                    # Автоопределение языка по имени файла
+                    name_upper = file_name.upper()
+                    if "EN" in name_upper or "ENG" in name_upper:
+                        lang = "EN"
+                    elif "UA" in name_upper or "UKR" in name_upper:
+                        lang = "UA"
+                    elif "RU" in name_upper or "RUS" in name_upper:
+                        lang = "RU"
+                    else:
+                        lang = default_lang
+
+                    sourse_list.append((raw_url, lang))
+                    existing_sources.add(raw_url)
+
+    return sourse_list
+
+
+# --- Пример использования ---
+SOURSE = [
+    ("https://example.com", "RU"),
+]
+
+# Дополняем список файлами из репозитория camolenick/My_IPTV
+SOURSE = SORFE_UNIT(SOURSE, exclude_files={"my_channels.m3u", "2067_First.m3u"})
+
+for url, lang in SOURSE:
+    print(f"[{lang}] {url}")
 
 def log(msg):
     print(msg)
