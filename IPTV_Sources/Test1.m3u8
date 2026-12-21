@@ -1,0 +1,3349 @@
+#EXTM3U
+#EXTINF:0,🚦❄️19.12.2026|12-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTGRP:unsorted
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:0,Киномикс HD
+#EXTGRP:KINO
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:0,viju+ Comedy HD
+#EXTGRP:KINO
+http://185.46.16.239:8000/VIP_Comedy
+#EXTINF:0,viju+ Megahit HD
+#EXTGRP:KINO
+http://185.46.16.239:8000/VIP_Megahit
+#EXTINF:0,viju+ Premiere HD
+#EXTGRP:KINO
+http://185.46.16.239:8000/VIP_Premiere
+#EXTINF:0,viju TV1000 action
+#EXTGRP:KINO
+http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
+#EXTINF:0,FILM TV HD
+#EXTGRP:KINO
+https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
+#EXTINF:0,FILM TV Кінозал
+#EXTGRP:KINO
+https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
+#EXTINF:0,Новосілки ТБ
+#EXTGRP:KINO
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
+#EXTINF:0,Бровари Кіно TV
+#EXTGRP:KINO
+https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
+#EXTINF:0,Hollywood
+#EXTGRP:KINO
+http://212.42.102.51:802/play/hollywood
+#EXTINF:0,Иллюзион+
+#EXTGRP:KINO
+http://185.46.16.239:8000/Illyuzion+
+#EXTINF:0,Кино ТВ
+#EXTGRP:KINO
+http://185.46.16.239:8000/Kino_TV
+#EXTINF:0,Kino TV
+#EXTGRP:KINO
+http://194.152.35.17/kino-tv/index.m3u8
+#EXTINF:0,ТВ|21
+#EXTGRP:KINO
+http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
+#EXTINF:0,КИНОСАТ
+#EXTGRP:KINO
+http://5.188.221.43:8080/play/kinosat
+#EXTINF:0,ЗОВ ТВ Black
+#EXTGRP:KINO
+https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
+#EXTINF:0,STAR CINEMA HD
+#EXTGRP:KINO
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
+#EXTINF:0,Cinema
+#EXTGRP:KINO
+http://194.152.35.17/cinema/index.m3u8
+#EXTINF:0,Смотрим 100% Любовь
+#EXTGRP:KINO
+https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+#EXTINF:0,TvBoom-ViP
+#EXTGRP:KINO
+https://kb.catcast.tv/content/49702/index.m3u8
+#EXTINF:0,Кино 1 International
+#EXTGRP:KINO
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:0,NST
+#EXTGRP:KINO
+http://178.134.1.158:8081/nst/index.m3u8?token=tva.in.ua
+#EXTINF:0,Кинозалы 2
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 3
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 4
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+#EXTINF:0,Кинозалы 5
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 6
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 7
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 8
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 9
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 10
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 11
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 12
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 13
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba64/index.m3u8
+#EXTINF:0,Кинозалы 14
+#EXTGRP:KINO
+https://lbgo.bozztv.com/07/ushba65/index.m3u8
+#EXTINF:0,TNT
+#EXTGRP:KINO
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:0,СТС
+#EXTGRP:KINO
+http://5.188.221.43:8080/play/sts
+#EXTINF:0,СТС 720x576
+#EXTGRP:KINO
+http://31.131.141.195:8000/play/2030/index.m3u8
+#EXTINF:0,STS
+#EXTGRP:KINO
+http://185.46.16.239:8000/STS
+#EXTINF:0,Домашний
+#EXTGRP:KINO
+http://5.188.221.43:8080/play/domashniy
+#EXTINF:0,Домашний 720x576
+#EXTGRP:KINO
+http://31.131.141.195:8000/play/a001/index.m3u8
+#EXTINF:0,Che TV
+#EXTGRP:KINO
+http://194.152.35.17/che/index.m3u8
+#EXTINF:0,Че!
+#EXTGRP:KINO
+http://5.188.221.43:8080/play/che
+#EXTINF:0,ТV 3
+#EXTGRP:KINO
+http://5.188.221.43:8080/play/tv3
+#EXTINF:0,ТВ3
+#EXTGRP:KINO
+http://194.152.35.17/tv-3/index.m3u8
+#EXTINF:0,ТВ 3
+#EXTGRP:KINO
+http://31.131.141.195:8000/play/a002/index.m3u8
+#EXTINF:0,Иллюзион
+#EXTGRP:KINO
+http://185.46.16.239:8000/Russkiy_Illyuzion
+#EXTINF:0,Пятница
+#EXTGRP:KINO
+http://5.188.221.43:8080/play/Pyatnica
+#EXTINF:0,Пятница 720x576
+#EXTGRP:KINO
+http://31.131.141.195:8000/play/2060/index.m3u8
+#EXTINF:0,M Золотая коллекция
+#EXTGRP:KINO
+http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
+#EXTINF:0,Бел 3 HD
+#EXTGRP:KINO
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:0,ПЕРШИЙ HD
+#EXTGRP:Україна
+https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
+#EXTINF:0,Суспільне Перший (T2) (UA)
+#EXTGRP:Україна
+http://portal.ott.pink/C5UK_SyspilnePershiyT2/index.m3u8?token=B0B73593320445A22451378DF37B3E76
+#EXTINF:0,1+1 Марафон
+#EXTGRP:Україна
+https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
+#EXTINF:0,1+1 International
+#EXTGRP:Україна
+https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:0,1+1 UA
+#EXTGRP:Україна
+http://m3u8.ott.blue/C5UK_1plus1SD/mpegts?token=94450098895765784220366841698509
+#EXTINF:0,1+1 Україна
+#EXTGRP:Україна
+http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:0,1+1 Україна (UA)
+#EXTGRP:Україна
+http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
+#EXTINF:0,НТН
+#EXTGRP:Україна
+https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
+#EXTINF:0,Epic Drama HD
+#EXTGRP:Україна
+http://195.189.60.253/118/index.m3u8
+#EXTINF:0,ЗАКОН ТВ+
+#EXTGRP:Україна
+http://195.189.60.253/zakon_tv_hd/video.m3u8
+#EXTINF:0,МАСОН ТВ
+#EXTGRP:Україна
+http://195.189.60.253/mason_tv_hd/video.m3u8
+#EXTINF:0,FILM TV HD
+#EXTGRP:Україна
+https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
+#EXTINF:0,FILM TV Кінозал
+#EXTGRP:Україна
+https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
+#EXTINF:0,Новосілки ТБ
+#EXTGRP:Україна
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
+#EXTINF:0,Бровари Кіно TV
+#EXTGRP:Україна
+https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
+#EXTINF:0,МИ+ УКРАЇНА HD
+#EXTGRP:Україна
+https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
+#EXTINF:0,5 Канал HD fas-tv*com
+#EXTGRP:Україна
+https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
+#EXTINF:0,Армія ТБ
+#EXTGRP:Україна
+https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
+#EXTINF:0,Армія TB
+#EXTGRP:Україна
+http://portal.ott.pink/C5UK_ArmyTVHD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:0,Перший Кабельний
+#EXTGRP:Україна
+http://91.226.35.134:8081/PK
+#EXTINF:0,FREE ДОМ
+#EXTGRP:Україна
+https://dash2.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:0,FREEDOM UA HD
+#EXTGRP:Україна
+http://portal.ott.pink/C3UK_UATVRU/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
+#EXTINF:0,Espreso TV
+#EXTGRP:Україна
+https://dash3.antik.sk/live/test_espresso/playlist.m3u8
+#EXTINF:0,Еспресо HD
+#EXTGRP:Україна
+https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
+#EXTINF:0,24 Канал
+#EXTGRP:Україна
+http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/chunklist.m3u8
+#EXTINF:0,СK 1
+#EXTGRP:Україна
+http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
+#EXTINF:0,Рада
+#EXTGRP:Україна
+https://api-tv.ipnet.ua/api/v1/manifest/1312714970.m3u8
+#EXTINF:0,НТК Коломия
+#EXTGRP:Україна
+https://stream.ntktv.ua/s/ntk/ntk.m3u8?cur=tva.org.ua&key=3i277
+#EXTINF:0,ТВА tva*org-ua
+#EXTGRP:Україна
+http://hls.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
+#EXTINF:0,ТВА tva*in-ua
+#EXTGRP:Україна
+http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
+#EXTINF:0,33 канал (Хмельницький)
+#EXTGRP:Україна
+https://33news.org/33chanel/live/chunklist_w459617257.m3u8
+#EXTINF:0,Перший міський Кривий Ріг
+#EXTGRP:Україна
+https://cdn1.live-tv.cloud/1tvkr/1tvkr-abr-lq/playlist.m3u8
+#EXTINF:0,TV Rivne 1
+#EXTGRP:Україна
+https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
+#EXTINF:0,Глас
+#EXTGRP:Україна
+http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
+#EXTINF:0,Чернівецький Промінь HD
+#EXTGRP:Україна
+http://langate.tv/promin/live_720/index.m3u8
+#EXTINF:0,СК1 (Житомир)
+#EXTGRP:Україна
+http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr-lq/playlist.m3u8
+#EXTINF:0,НТК
+#EXTGRP:Україна
+http://stream.ntktv.ua/s/ntk/ntk.m3u8
+#EXTINF:0,Сфера ТВ
+#EXTGRP:Україна
+http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
+#EXTINF:0,Discovery Channel HD
+#EXTGRP:Каналы с VPN
+http://5.188.159.128:8070/DiscoveryChannel/index.m3u8
+#EXTINF:0,HOLLYWOOD HD
+#EXTGRP:Каналы с VPN
+http://5.188.159.128:8070/HOLLYWOOD_HD/index.m3u8
+#EXTINF:0,Кинопремьера
+#EXTGRP:Каналы с VPN
+http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
+#EXTINF:0,Киносвидание
+#EXTGRP:Каналы с VPN
+http://5.188.159.128:8070/kinosvidanie/index.m3u8
+#EXTINF:0,IPTVPLAY ВЕДЬМАК
+#EXTGRP:Каналы с VPN
+http://5.188.158.65:4040/IPTVPLAYVEDMAK.tv/video.m3u8?token=lqRGka5-YwwqF0
+#EXTINF:0,IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
+#EXTGRP:Каналы с VPN
+http://5.188.158.65:4040/IPTVPLAY10KOROLEVSTVO.tv/video.m3u8?token=lqRGka5-YwwqF0
+#EXTINF:0,Сериал Пёс
+#EXTGRP:Каналы с VPN
+https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:0,Еврокино
+#EXTGRP:Каналы с VPN
+http://vod.tuva.ru/eurokino/index.m3u8
+#EXTINF:0,Kино TV
+#EXTGRP:Каналы с VPN
+http://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:0,НСТ SD
+#EXTGRP:Каналы с VPN
+http://vod.tuva.ru/nst/index.m3u8
+#EXTINF:0,РОМАН
+#EXTGRP:Каналы с VPN
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:0,Моя Планета
+#EXTGRP:Каналы с VPN
+http://vod.tuva.ru/myplanet/index.m3u8
+#EXTINF:0,Наука 2.0
+#EXTGRP:Каналы с VPN
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:0,Твоё ТВ HD
+#EXTGRP:Каналы с VPN
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:0,Твоё ТВ HD Юмор
+#EXTGRP:Каналы с VPN
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:0,KinoMix Юрич
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/yurich_kinomix_live
+#EXTINF:0,KinoMix Юрич 2
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/dak3767_live
+#EXTINF:0,фильмы для вас
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/maldrvsetv_live
+#EXTINF:0,Фильмы сериалы трансляции
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/id582512126_live
+#EXTINF:0,ФИЛЬМЫ_СЕРИАЛЫ_24_7_LIVE
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/films_serials_24_7_live_live
+#EXTINF:0,SerialTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/serialtv_live
+#EXTINF:0,serial4u
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/serial4u_live
+#EXTINF:0,Тоха Киноман
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinomania_stream_live
+#EXTINF:0,Alex.Films
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/alex.films_live
+#EXTINF:0,Baragozz_TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/baragozz_tv_live
+#EXTINF:0,𝕂𝔸ℂℂ𝔼𝕋𝔸
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kasseta_live
+#EXTINF:0,Тоха Стрим
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/toxa_stream_live
+#EXTINF:0,Мы из 90-х
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/miiz90x_live
+#EXTINF:0,Кинотека FULL_HD
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinoteka_full_hd_top_live
+#EXTINF:0,lampoTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/lampotv_live
+#EXTINF:0,Игрун 1997
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/igrun1997_live
+#EXTINF:0,swat2k
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/swat2k_live
+#EXTINF:0,ОсторожноМодерн2
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/ostorozhnomodern2_live
+#EXTINF:0,КОМЕДИИ 24/7
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/cmexye4ku_live
+#EXTINF:0,ROMEO Video
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/romeovideo_live
+#EXTINF:0,TopMoment LiVE
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/topmomentlive_live
+#EXTINF:0,Назад в СССР
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/backtotheussr_live
+#EXTINF:0,У КРАЯ БЕЗДНЫ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/ddator_live
+#EXTINF:0,MAX LIVЕ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/maximum_live
+#EXTINF:0,Егор Егорыч ))
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/yegor_yegorych_live
+#EXTINF:0,VHS кино
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/and7610_live
+#EXTINF:0,BOH
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/boh_music_live
+#EXTINF:0,IGROComp
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/igrocomp_live
+#EXTINF:0,dj Zour
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/zsmedia_live
+#EXTINF:0,ВАСЬКИНЫ ЗАБАВЫ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/poe2proxodim_live
+#EXTINF:0,LifeZ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/zhekos_live
+#EXTINF:0,AlexVira
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/alexvira_live
+#EXTINF:0,MилаШ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/milah_live
+#EXTINF:0,Шурентий Live
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/shurentiy_live_live
+#EXTINF:0,Киномульт_HD
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinomult_hd_live
+#EXTINF:0,NEZABUDKA
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/nezabudka_live
+#EXTINF:0,FRXNKL1N
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/frxnkl1n_live
+#EXTINF:0,Кладовая Фильмов
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/skladfilm_live
+#EXTINF:0,NeoVision TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:0,KinoPro
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinopro_live
+#EXTINF:0,Tyty35Rus
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/tytytv_live
+#EXTINF:0,RE_BOOT
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/re_boot_live
+#EXTINF:0,1st_witch
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/witch_live
+#EXTINF:0,УЖАС ТВ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/horrortv_live
+#EXTINF:0,FilmsSerialsEveryDay
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:0,КиноСериалы
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/zagar_live
+#EXTINF:0,KinoБайт-Лучшие фильмы
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/moviebytes_live
+#EXTINF:0,Мир Ехо
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/mirdobro_live
+#EXTINF:0,VHS store
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/channel36774366_live
+#EXTINF:0,_Kurt_TV_
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/_kurt_tv__live
+#EXTINF:0,film4khdLIVE
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/film4khdclub_live
+#EXTINF:0,VideoSerial
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/video_serial_live
+#EXTINF:0,ФИЛЬМЫ у Максима
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/mmaxim0vich_live
+#EXTINF:0,Коновал  ТВ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/tvkonoval_live
+#EXTINF:0,ZubrilomFilm
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/zubrilomfilm_live
+#EXTINF:0,kinofon_
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinofon_live
+#EXTINF:0,Aisman
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/aisman_live
+#EXTINF:0,Video Channel
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/video_channel_live
+#EXTINF:0,Эквилибриум69
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/equilibrium_live
+#EXTINF:0,AkudjiTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/akudjitv_live
+#EXTINF:0,ChowAmigo
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/chowamigo_live
+#EXTINF:0,Евгений / Эра VHS
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vhs90s_live
+#EXTINF:0,АPRICUS live
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/apricus_live
+#EXTINF:0,VHS Power
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/noir_live
+#EXTINF:0,ДиТи
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/mychennal123456_live
+#EXTINF:0,Дикарка
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/dikarka_live
+#EXTINF:0,priest_kod
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/priest_kod_live
+#EXTINF:0,Tоny
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/ordinary_people_live
+#EXTINF:0,Aleksej 54 rus
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/aleksej26_live
+#EXTINF:0,VKTV HD CINEMA
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vktv_hd_cinema_live
+#EXTINF:0,MetalAlex
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/metalalex_live
+#EXTINF:0,Кинотеатр без билетов
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/x-x-vanes-x-x_live
+#EXTINF:0,Real State Films
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/rsf_live
+#EXTINF:0,KatastroFF
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/katastroff_live
+#EXTINF:0,DVD online
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinostream_rezerv_live
+#EXTINF:0,BOSSFILM
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/bossfilm_live
+#EXTINF:0,Kinoshnik_8
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinoshnik_8_live
+#EXTINF:0,KinoFans
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinofans_live
+#EXTINF:0,Vitun1988
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vitun_88_live
+#EXTINF:0,КИНОШКИНО
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinoshkino_live
+#EXTINF:0,МирКино
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/ncd_live
+#EXTINF:0,Kinowalk_tv
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinowalk_live
+#EXTINF:0,ПАРАНОРМАЛЬНЫЙ АРХИВ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/paranormal404_live
+#EXTINF:0,ScripachTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/scripachtv_live
+#EXTINF:0,VideoArsenal
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/videoarsenal_live
+#EXTINF:0,Kino Jam
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinojam_live
+#EXTINF:0,SeleCaoTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/selecaotv_live
+#EXTINF:0,SeleCaoTV1
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/selecaotv1_live
+#EXTINF:0,Video_Prokat
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/video_prokat_live
+#EXTINF:0,MovieToper
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/movietoper_live
+#EXTINF:0,TimeToHorror
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/timetohorror_live
+#EXTINF:0,TimeToMovie
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/timetomovie_live
+#EXTINF:0,Blockbusters Time
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/blockbusterstime_live
+#EXTINF:0,Cinema Time
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/cinematime_live
+#EXTINF:0,kinolampa
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinolampa_live
+#EXTINF:0,Пᛊየᛒьᵻӥ የጸሏ
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/perviryad_live
+#EXTINF:0,VHS Forever
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vhs-forever_live
+#EXTINF:0,ВИДЕОКАССЕТА
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vhs90e_live
+#EXTINF:0,Фильмоскоп
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/filmscope_live
+#EXTINF:0,VB-All-In-One
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vb-all-in-one_live
+#EXTINF:0,VB-RusSerails
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/russerials_live
+#EXTINF:0,LEGION TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/legion-tv_live
+#EXTINF:0,КиноНонСтоп
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/nonestopmovie_live
+#EXTINF:0,Х-TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/durkalive_live
+#EXTINF:0,Mr DRAGON live
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/mrdragonlive_live
+#EXTINF:0,МузCOVERрадио
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/muzcoverradio_live
+#EXTINF:0,Kira_freak1993
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kirafreak_live
+#EXTINF:0,grislytoe
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/grislytoe_live
+#EXTINF:0,КИНОЛЕНТА LIVE
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinolenta_live
+#EXTINF:0,Maslorub live
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/zaumka_live
+#EXTINF:0,НОСТАЛЬГИЯ LIVE
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/nostal77_live
+#EXTINF:0,Йохан грохан
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/johan_grohan_live
+#EXTINF:0,STRIMACH
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/strimach_live
+#EXTINF:0,Katastroff
+#EXTGRP:Кинозалы  VPN
+https://kinowalk.hopto.org/katastroff_live
+#EXTINF:0,КИНОУЖАС HD
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinouzhas_live
+#EXTINF:0,Legion tv
+#EXTGRP:Кинозалы  VPN
+https://kinowalk.hopto.org/legion-tv_live
+#EXTINF:0,Kinowalk prime
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kinowalk_prime_live
+#EXTINF:0,VideoVk
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/videovk_live
+#EXTINF:0,Dimpon TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/dimpon_live
+#EXTINF:0,Solo ink
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/soloink_live
+#EXTINF:0,LucyBedma
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/lucyvedminaaaa_live
+#EXTINF:0,SeverTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/severtv_live
+#EXTINF:0,Кинотека
+#EXTGRP:Кинозалы  VPN
+https://kinowalk.hopto.org/kinoteka_full_hd_top_live
+#EXTINF:0,SaN4еZ
+#EXTGRP:Кинозалы  VPN
+https://kinowalk.hopto.org/san4ez09_live
+#EXTINF:0,Ёжик в тумане
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/hurumburumum_live
+#EXTINF:0,BOGI
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/aleksey_24rus_live
+#EXTINF:0,NikNik-TV
+#EXTGRP:Кинозалы  VPN
+https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
+#EXTINF:0,3JIou TaTapuH
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/3jiou_tatapuh_live
+#EXTINF:0,ZumiBox
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/zumibox_live
+#EXTINF:0,InMuNa Live
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/inmuna_live
+#EXTINF:0,Канал Disney Онлайн
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kanaldisneyonline_live
+#EXTINF:0,JTX Online
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/jtxonline_live
+#EXTINF:0,Wfliq
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/wfliq_live
+#EXTINF:0,FoxKids-Remastered
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/foxkids_remastered_live
+#EXTINF:0,Play 4 Fun
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/play4fun_live
+#EXTINF:0,Kycman
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/kycman_live
+#EXTINF:0,Disney XD
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/disneyxd_live
+#EXTINF:0,TopMoment TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/topmoment_live
+#EXTINF:0,Мультфильмы VHS
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/myvhs_live
+#EXTINF:0,MAKARSTRIM
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/makarstrim_live
+#EXTINF:0,RetroMusic
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/retromus_live
+#EXTINF:0,SANSEY_RU
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/sansey_ru_live
+#EXTINF:0,CZM Music
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/czmmusic_live
+#EXTINF:0,NZTV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/nztv_live
+#EXTINF:0,VB_EDH90sandDH90s
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vb_edh90sanddh90s_live
+#EXTINF:0,VB_GH_and_RandB
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/gh_and_randb_live
+#EXTINF:0,VBRusDancePops80-90
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/vbrusdancepops80_live
+#EXTINF:0,OldClip TV
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/oldclip_live
+#EXTINF:0,bstmsc
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/bstmsc_live
+#EXTINF:0,mp4_collection
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/mp4_collection_live
+#EXTINF:0,TechnoDanceMusic
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/technodancemusic_live
+#EXTINF:0,Um! Music
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/umelyiretro_live
+#EXTINF:0,Песни о любви
+#EXTGRP:Кинозалы  VPN
+http://kinowalk.hopto.org/meteor_live
+#EXTINF:0,ТНТ HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9128
+#EXTINF:0,ТНТ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9018
+#EXTINF:0,ТНТ4
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9098
+#EXTINF:0,Viasat Explore
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9184
+#EXTINF:0,Viasat Nature
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9186
+#EXTINF:0,Galaxy
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9071
+#EXTINF:0,Домашние животные
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9035
+#EXTINF:0,Поехали!
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9082
+#EXTINF:0,Охота и рыбалка
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9034
+#EXTINF:0,Живая планета
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9047
+#EXTINF:0,Моя планета HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9087
+#EXTINF:0,Нано ТВ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9138
+#EXTINF:0,Большая азия
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9146
+#EXTINF:0,Моя планета
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9040
+#EXTINF:0,Открытый мир
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9191
+#EXTINF:0,Живая Природа HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9066
+#EXTINF:0,Техно 24
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9056
+#EXTINF:0,ТВ3
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9014
+#EXTINF:0,Авто 24
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9031
+#EXTINF:0,Ретро
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9032
+#EXTINF:0,Здоровое ТВ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9036
+#EXTINF:0,Драйв
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9039
+#EXTINF:0,Бестселлер
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9043
+#EXTINF:0,НСТ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9057
+#EXTINF:0,Доктор
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9058
+#EXTINF:0,Восток ТВ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9064
+#EXTINF:0,TV XXI
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9067
+#EXTINF:0,Кино ТВ HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9113
+#EXTINF:0,TV1000
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9181
+#EXTINF:0,TV1000 action
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9182
+#EXTINF:0,TV1000 р кино
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9183
+#EXTINF:0,СТС
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9012
+#EXTINF:0,Домашний
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9013
+#EXTINF:0,Пятница
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9015
+#EXTINF:0,Рллюзион
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9027
+#EXTINF:0,Иллюзион+
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9028
+#EXTINF:0,Зоопарк
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9029
+#EXTINF:0,Вопросы и ответы
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9038
+#EXTINF:0,Усадьба
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9037
+#EXTINF:0,Кино ТВ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9046
+#EXTINF:0,Экстрим
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9095
+#EXTINF:0,Комедия
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9050
+#EXTINF:0,Cinema
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9053
+#EXTINF:0,Точка ТВ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9073
+#EXTINF:0,Бобёр
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9077
+#EXTINF:0,Время
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9080
+#EXTINF:0,Дом кино
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9079
+#EXTINF:0,Роман HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9085
+#EXTINF:0,Дом Кино Премиум HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9084
+#EXTINF:0,2x2
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9099
+#EXTINF:0,СТС Love
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9104
+#EXTINF:0,Че
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9141
+#EXTINF:0,Кинопоказ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9150
+#EXTINF:0,Точка отрыва
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9151
+#EXTINF:0,Amedia 1
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9155
+#EXTINF:0,Amedia 2 HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9156
+#EXTINF:0,Загородная жизнь
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9157
+#EXTINF:0,Кинопремьера HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9162
+#EXTINF:0,Киносемья
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9161
+#EXTINF:0,Кинохит
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9163
+#EXTINF:0,Киноужас
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9193
+#EXTINF:0,Мужское Кино HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9165
+#EXTINF:0,Киносвидание
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9164
+#EXTINF:0,Мосфильм. Золотая коллекция
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9169
+#EXTINF:0,Timeless Dizi Channel
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9189
+#EXTINF:0,Мультимузыка
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9045
+#EXTINF:0,Уникум
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9026
+#EXTINF:0,Da Vinci
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9188
+#EXTINF:0,Детский мир
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9063
+#EXTINF:0,Мульт HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9086
+#EXTINF:0,О!
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9092
+#EXTINF:0,Ani
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9049
+#EXTINF:0,Супергерои
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9194
+#EXTINF:0,Карусель
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9007
+#EXTINF:0,Ностальгия
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9195
+#EXTINF:0,viju+ Sport
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9187
+#EXTINF:0,МАТЧ HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9094
+#EXTINF:0,Матч ТВ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9002
+#EXTINF:0,SPORT!+ Арена
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9153
+#EXTINF:0,SPORT!+ Страна
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9154
+#EXTINF:0,SPORT!+ Игра
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9152
+#EXTINF:0,SPORT!+ БОЕЦ
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9107
+#EXTINF:0,SPORT!+ ФУТБОЛ 1 HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9114
+#EXTINF:0,SPORT!+ футбол 1
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9108
+#EXTINF:0,SPORT!+ ФУТБОЛ 2 HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9111
+#EXTINF:0,SPORT!+ Футбол 3
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9112
+#EXTINF:0,SPORT!+ ФУТБОЛ 3 HD
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9116
+#EXTINF:0,Футбол
+#EXTGRP:ЦитадельVPN
+http://tv.ttk.mx:9065
+#EXTINF:0,Сити Эдем - КиноАзия
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/34393/index.m3u8
+#EXTINF:0,Сити Эдем - КиноАрт
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/38398/index.m3u8
+#EXTINF:0,Сити Эдем - КиноДетектив
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/41327/index.m3u8
+#EXTINF:0,Сити Эдем - КиноДок
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/38354/index.m3u8
+#EXTINF:0,Сити Эдем - КиноДрама
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/45269/index.m3u8
+#EXTINF:0,Сити Эдем - КиноКлассика
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden..tv/content/34185/index.m3u8
+#EXTINF:0,Сити Эдем - КиноКомедия
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/41331/index.m3u8
+#EXTINF:0,Сити Эдем - КиноМистика
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/40783/index.m3u8
+#EXTINF:0,Сити Эдем - КиноФантастика
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/45268/index.m3u8
+#EXTINF:0,Сити Эдем - КиноЭкшен
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/41333/index.m3u8
+#EXTINF:0,Сити Эдем - Теленовелла
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/46209/index.m3u8
+#EXTINF:0,Сити Эдем - Бирма Play
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/34100/index.m3u8
+#EXTINF:0,Сити Эдем - Классическая Музыка
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/47400/index.m3u8
+#EXTINF:0,Сити Эдем - Сиртаки ТВ
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/46421/index.m3u8
+#EXTINF:0,Сити Эдем - АвтоГид
+#EXTGRP:Кинозал Сити Эдем
+https://cityeden.catcast.tv/content/47515/index.m3u8
+#EXTINF:0,Шоу Бенни Хилла
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba62/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мистер Бин
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba45/index.m3u8
+#EXTINF:0,Маша и медведь
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba79/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мультфильмы
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba80/tracks-v1a1/mono.m3u8
+#EXTINF:0,Танцы 1
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba98/tracks-v1a1/mono.m3u8
+#EXTINF:0,Танцы 2
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba97/tracks-v1a1/mono.m3u8
+#EXTINF:0,Танцы 3
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba56/tracks-v1a1/mono.m3u8
+#EXTINF:0,Тик Ток
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba61/index.m3u8
+#EXTINF:0,Gameplay трейлеры
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba44/index.m3u8
+#EXTINF:0,Спорт
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba46/tracks-v1a1/mono.m3u8
+#EXTINF:0,Овертайм
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba55/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 1
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba82/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 2
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 3
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 4
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+#EXTINF:0,Кинозалы 5
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 6
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 7
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 8
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 9
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 10
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 11
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 12
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+#EXTINF:0,Кинозалы 13
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba64/index.m3u8
+#EXTINF:0,Кинозалы 14
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba65/index.m3u8
+#EXTINF:0,Retrovision
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rvision/tracks-v1a1/mono.m3u8
+#EXTINF:0,Retrovision Motor
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
+#EXTINF:0,Retrovision Кинопанорама
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
+#EXTINF:0,Retrovision Movies
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
+#EXTINF:0,Retrovision Classic
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 1
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-t1/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 2
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-t2/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 3
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-t3/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 4
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-t4/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 6
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-monj/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 7
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m3/index.m3u8
+#EXTINF:0,Музыка 8
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba66/index.m3u8
+#EXTINF:0,Музыка 9
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-RogerWaters/index.m3u8
+#EXTINF:0,Музыка 10
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-t5/tracks-v1a1/mono.m3u8
+#EXTINF:0,Музыка 11
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m2/tracks-v1a1/mono.m3u8
+#EXTINF:0,Blues Music
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba0/tracks-v1a1/mono.m3u8
+#EXTINF:0,Midnight Lust Music
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-midnightlustmusic/index.m3u8
+#EXTINF:0,Mafia
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-mafia/tracks-v1a1/mono.m3u8
+#EXTINF:0,Kpop Play TV
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m4/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мода 1
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-t8/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мода 2
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m6/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мода 3
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m7/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мода 4
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m8/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мода 5
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m9/tracks-v1a1/mono.m3u8
+#EXTINF:0,Мода 6
+#EXTGRP:Usba TV
+https://lbgo.bozztv.com/07/ushba-m1/tracks-v1a1/mono.m3u8
+#EXTINF:0,TV1000
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:0,TV1000 кино
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:0,TV1000 Action
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:0,Vip Comedy
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:0,VIP Megahit HD
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:0,Vip Premiere
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:0,Киносат
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:0,Киносвидание
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+#EXTINF:0,КиноХит
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:0,.sci-fi
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:0,Amedia 2
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#EXTINF:0,Amedia Hit
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:0,Бестселлер
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
+#EXTINF:0,Детектив
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:0,Роман
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
+#EXTINF:0,ТВ3
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
+#EXTINF:0,Пятница
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
+#EXTINF:0,Че
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+#EXTINF:0,СТС
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
+#EXTINF:0,СТС Love
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:0,Суббота
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:0,8 Канал
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-a308d006109b1c1f/video.m3u8
+#EXTINF:0,Домашний
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:0,Viasat Explore
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+#EXTINF:0,Viasat History
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+#EXTINF:0,Viasat Nature
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:0,Большая Азия
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
+#EXTINF:0,Загородная жизнь
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+#EXTINF:0,Моя Планета
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:0,Авто 24
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:0,Жара
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
+#EXTINF:0,Живи Активно
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:0,Здоровое ТВ
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#EXTINF:0,Мужской
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:0,Продвижение
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-86cc4bfff941b275/video.m3u8
+#EXTINF:0,Точка Отрыва
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
+#EXTINF:0,Точка ТВ
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8
+#EXTINF:0,Ю
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:0,Солнце
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
+#EXTINF:0,2x2
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
+#EXTINF:0,Мульт
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
+#EXTINF:0,Бобёр
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+#EXTINF:0,Gulli Girl
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
+#EXTINF:0,Карусель
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
+#EXTINF:0,Мультиландия
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:0,СТС Kids
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
+#EXTINF:0,TiJi
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
+#EXTINF:0,Малыш
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
+#EXTINF:0,KHL
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
+#EXTINF:0,Extreme Sports
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:0,Матч ТВ
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8
+#EXTINF:0,Матч! Арена
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+#EXTINF:0,Матч! Игра
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+#EXTINF:0,Матч! Премьер
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+#EXTINF:0,Матч! Страна
+#EXTGRP:Оргтехсервис VPN
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+#EXTINF:0,Big Planet
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/big_planet/index.m3u8?token=+W2MSER
+#EXTINF:0,Моя планета
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/moya_planeta/index.m3u8?token=+W2MSER
+#EXTINF:0,Viasat Explore
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/viju_explore/index.m3u8?token=+W2MSER
+#EXTINF:0,Viasat History
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/viju_history/index.m3u8?token=+W2MSER
+#EXTINF:0,Загородная жизнь
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/zagorodnaya_zhizn/index.m3u8?token=+W2MSER
+#EXTINF:0,Живая планета
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/zhivaya_planeta/index.m3u8?token=+W2MSER
+#EXTINF:0,2x2
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/2x2/index.m3u8?token=+W2MSER
+#EXTINF:0,FAN
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/fan/index.m3u8?token=+W2MSER
+#EXTINF:0,SHOT TV
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/shottv/index.m3u8?token=+W2MSER
+#EXTINF:0,TV XXI
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/xxi/index.m3u8?token=+W2MSER
+#EXTINF:0,ДОМАШНИЙ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/home/index.m3u8?token=+W2MSER
+#EXTINF:0,ДОРАМА
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/dorama/index.m3u8?token=+W2MSER
+#EXTINF:0,ЕВРОКИНО
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/evrokino/index.m3u8?token=+W2MSER
+#EXTINF:0,КИНО ТВ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinotv/index.m3u8?token=+W2MSER
+#EXTINF:0,КИНОМИКС
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinomix/index.m3u8?token=+W2MSER
+#EXTINF:0,КИНОСЕРИЯ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinoseriya/index.m3u8?token=+W2MSER
+#EXTINF:0,КИНОУЖАС
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinouzhas/index.m3u8?token=+W2MSER
+#EXTINF:0,НАШЕ НОВОЕ КИНО
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/nashe_novoe_kino/index.m3u8?token=+W2MSER
+#EXTINF:0,НОСТАЛЬГИЯ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/nostalgiya/index.m3u8?token=+W2MSER
+#EXTINF:0,НСТ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/nst/index.m3u8?token=+W2MSER
+#EXTINF:0,Cinema
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/cinema/index.m3u8?token=+W2MSER
+#EXTINF:0,Дом кино
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/dom_kino/index.m3u8?token=+W2MSER
+#EXTINF:0,Индия
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/indiya/index.m3u8?token=+W2MSER
+#EXTINF:0,Кинеко HD
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kineko/index.m3u8?token=+W2MSER
+#EXTINF:0,Киносемья
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinofamily/index.m3u8?token=+W2MSER
+#EXTINF:0,Кинохит
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinohit/index.m3u8?token=+W2MSER
+#EXTINF:0,Киноман
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinoman/index.m3u8?token=+W2MSER
+#EXTINF:0,Кинокомедия
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinokomedia/index.m3u8?token=+W2MSER
+#EXTINF:0,Киносвидание
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kinosvidanie/index.m3u8?token=+W2MSER
+#EXTINF:0,Комедия
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/komedia/index.m3u8?token=+W2MSER
+#EXTINF:0,Любимое кино
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/lubimoe_kino/index.m3u8?token=+W2MSER
+#EXTINF:0,Золотая коллекция
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/mosfilm/index.m3u8?token=+W2MSER
+#EXTINF:0,Мужское кино
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/muzhskoe_kino/index.m3u8?token=+W2MSER
+#EXTINF:0,Родное кино
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/rodnoe_kino/index.m3u8?token=+W2MSER
+#EXTINF:0,Роман
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/russian_roman/index.m3u8?token=+W2MSER
+#EXTINF:0,СТС
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/sts/index.m3u8?token=+W2MSER
+#EXTINF:0,Авто 24
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/avto_24/index.m3u8?token=+W2MSER
+#EXTINF:0,Авто Плюс
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/avto_plus/index.m3u8?token=+W2MSER
+#EXTINF:0,Кто есть кто
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kto_est_kto/index.m3u8?token=+W2MSER
+#EXTINF:0,Кухня ТВ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kuhnya/index.m3u8?token=+W2MSER
+#EXTINF:0,КВН ТВ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/kvn_tv/index.m3u8?token=+W2MSER
+#EXTINF:0,Пес и ко
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/pes_i_ko/index.m3u8?token=+W2MSER
+#EXTINF:0,Пятница
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/piatnica/index.m3u8?token=+W2MSER
+#EXTINF:0,Зоопарк
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/zoopark/index.m3u8?token=+W2MSER
+#EXTINF:0,ТВ3
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/tv3/index.m3u8?token=+W2MSER
+#EXTINF:0,ТЕЛЕКАФЕ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/telecafe/index.m3u8?token=+W2MSER
+#EXTINF:0,ЧЕ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/che/index.m3u8?token=+W2MSER
+#EXTINF:0,Ю
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/u/index.m3u8?token=+W2MSER
+#EXTINF:0,ANI
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/ani/index.m3u8?token=+W2MSER
+#EXTINF:0,СОЛНЦЕ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/solnce/index.m3u8?token=+W2MSER
+#EXTINF:0,Мультимузыка
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/mult_i_muzika/index.m3u8?token=+W2MSER
+#EXTINF:0,МУЛЬТ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/mult/index.m3u8?token=+W2MSER
+#EXTINF:0,МУЛЬТ HD
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/mult_HD/index.m3u8?token=+W2MSER
+#EXTINF:0,Мама
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/mama/index.m3u8?token=+W2MSER
+#EXTINF:0,КАРУСЕЛЬ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/karusel/index.m3u8?token=+W2MSER
+#EXTINF:0,В гостях у сказки
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/v_gostyah_u_skazki/index.m3u8?token=+W2MSER
+#EXTINF:0,TIJI
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/tiji/index.m3u8?token=+W2MSER
+#EXTINF:0,Aiva
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/aiva/index.m3u8?token=+W2MSER
+#EXTINF:0,Матч! Арена
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/match_arena/index.m3u8?token=+W2MSER
+#EXTINF:0,МАТЧ! ИГРА
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/match_igra/index.m3u8?token=+W2MSER
+#EXTINF:0,Матч! Боец
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/match_boec/index.m3u8?token=+W2MSER
+#EXTINF:0,Матч! Страна
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/match_strana/index.m3u8?token=+W2MSER
+#EXTINF:0,MMA-TV.COM
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/mma_tv/index.m3u8?token=+W2MSER
+#EXTINF:0,KHL
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/khl/index.m3u8?token=+W2MSER
+#EXTINF:0,БОКС ТВ
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/box_tv/index.m3u8?token=+W2MSER
+#EXTINF:0,СТАРТ HD
+#EXTGRP:Квант-Телеком VPN
+http://31.210.208.171:8080/start/index.m3u8?token=+W2MSER
+#EXTINF:0,Киножелезо
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=OfV8xH1tsWAfCV1aZiCc0g&e=2097366147&scheme=https
+#EXTINF:0,Кинолаффка
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=1wF074zk90sqXtSCo-74ag&e=2097366147&scheme=https
+#EXTINF:0,Кино и Жизнь
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=9K3J-xkv1JMAsoOemt3Cvw&e=2097366148&scheme=https
+#EXTINF:0,Fox
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=R70cIToaPbmo8iUc-O2E3Q&e=2097366148&scheme=https
+#EXTINF:0,Fox Life
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=WJsIxS252jbUAOt6OHoeJA&e=2097366148&scheme=https
+#EXTINF:0,Мелодрамы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=3H7SWVzafRiqzxuGW2-wxQ&e=2097366149&scheme=https
+#EXTINF:0,Дорамы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=Uu1bGB03bvYDPTofcnthxg&e=2097366149&scheme=https
+#EXTINF:0,Фэнтези фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ZZWWCrNs_Sk3m6eHWQkl5g&e=2097366149&scheme=https
+#EXTINF:0,Триллеры фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=4G-3laoNAkMOy-tikqseOg&e=2097366149&scheme=https
+#EXTINF:0,Ужасы фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=PSYoau3crWNWjxVc3OgVWw&e=2097366150&scheme=https
+#EXTINF:0,Криминальные фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=UXmjIMtp8d6_9F3czU1VoA&e=2097366150&scheme=https
+#EXTINF:0,Фантастические фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=8MRUVhTRx6wa7rHoxX8taA&e=2097366151&scheme=https
+#EXTINF:0,Экшн фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=mwlFUSg_joNmE9DfU6ZaHQ&e=2097366151&scheme=https
+#EXTINF:0,Комедийные фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=nn6eVgrCuQea01uMj5VJhg&e=2097366151&scheme=https
+#EXTINF:0,Приключенческие фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=gDduJUNGQKoNoxw3CJzp1g&e=2097366152&scheme=https
+#EXTINF:0,Индийские фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=imCAlkIgmsjSlqtb4K2HAg&e=2097366152&scheme=https
+#EXTINF:0,Турецкие фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=dAWlA92aLGgHHntzOMsIRA&e=2097366152&scheme=https
+#EXTINF:0,Латиноамериканские фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=F90YpFW-pFRrQ0DOT6a1Xg&e=2097366152&scheme=https
+#EXTINF:0,Детективы каждый день
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=uzhWwQqRqLFEVBX_Lp1CaQ&e=2097366153&scheme=https
+#EXTINF:0,Фильмач
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=0L32GntJ_DtoD5tSnaNwlw&e=2097366153&scheme=https
+#EXTINF:0,Apple TV+Action Time
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=PMHkh6o3BhBiiH_pD1kJrQ&e=2097366154&scheme=https
+#EXTINF:0,Драматические фильмы
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=DKxgXVu4F2Y3yEEc3lXo6Q&e=2097366154&scheme=https
+#EXTINF:0,Epic Media Love
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=DWvYQ6pdF4h0SRK7DqXwow&e=2097366154&scheme=https
+#EXTINF:0,Epic Media Plus
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=L3DU70H2011saJTdMrazCw&e=2097366154&scheme=https
+#EXTINF:0,Amazon Prime Video mans' club
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=_hgBWTC3Z_LoSXt2HRiFXg&e=2097366155&scheme=https
+#EXTINF:0,Звездные войны
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=ICEV_8vum7z_7mA7OQnAig&e=2097366155&scheme=https
+#EXTINF:0,Гарри Поттер
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=X0sOXa2OVsFFC2itfxNlQw&e=2097366155&scheme=https
+#EXTINF:0,Властелин колец
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=3tdkbkT5Vj09kPK3GCy-_w&e=2097366155&scheme=https
+#EXTINF:0,Marvel
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=FuFZNcNGLgOEjrJm9tg_Xg&e=2097366156&scheme=https
+#EXTINF:0,Вселенная DC
+#EXTGRP:TubeVPN
+https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=JRcInIusHD3tXif4QRRcFQ&e=2097366156&scheme=https
+#EXTINF:0,Kinoman
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:0,Kinomiks
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:0,Kinopremyera
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:0,Kinosemya
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:0,Kino TV
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:0,Muzhskoe Kino
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:0,TV 1000
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:0,TV 1000 Kino
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:0,Indiyskoe Kino
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:0,Bollywood
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:0,Dom Kino
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:0,Nashe Novoe Kino
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:0,Mosfilm
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:0,Kineko
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:0,Avto24
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Avto24/index.m3u8
+#EXTINF:0,Ohota Rybalka
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:0,Navo
+#EXTGRP:Tест-17-08
+http://185.121.1.163:8083/Navo/index.m3u8
+#EXTINF:0,VIJU TV 1000 HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02j
+#EXTINF:0,КИНОМИКС HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02k
+#EXTINF:0,КИНОПРЕМЬЕРА HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02m
+#EXTINF:0,МУЖСКОЕ КИНО HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02n
+#EXTINF:0,ЕВРОКИНО HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02o
+#EXTINF:0,Kino
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a00z
+#EXTINF:0,ТВ 3
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02p
+#EXTINF:0,ИНДИЙСКОЕ КИНО
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02q
+#EXTINF:0,ИНДИЯ
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02r
+#EXTINF:0,Romance
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03j
+#EXTINF:0,Наше Новое кино
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03k
+#EXTINF:0,Ararat TV
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a001
+#EXTINF:0,ITC
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a002
+#EXTINF:0,Bari
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a00y
+#EXTINF:0,Կինոման HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02l
+#EXTINF:0,PREMIUM-1
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03n
+#EXTINF:0,PREMIUM-2
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03o
+#EXTINF:0,PREMIUM-3
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03p
+#EXTINF:0,PREMIUM-4
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03q
+#EXTINF:0,PREMIUM-5
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03r
+#EXTINF:0,PREMIUM-6
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03s
+#EXTINF:0,Լայֆ Հաք HD FILMZONE
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a021
+#EXTINF:0,DISCOVERY CHANEL HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a023
+#EXTINF:0,NATIONAL GEOGRAPHIC
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a024
+#EXTINF:0,DELTA TRAVEL
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a025
+#EXTINF:0,АВТО ПЛЮС
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a026
+#EXTINF:0,TLC HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a027
+#EXTINF:0,Охотник и рыболов HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a028
+#EXTINF:0,ANIMAL PLANET HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a029
+#EXTINF:0,NAT.GEO.WILD HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02a
+#EXTINF:0,КУХНЯ ТВ
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02b
+#EXTINF:0,Թավա ՏՎ HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02c
+#EXTINF:0,МАТЧ БОЕЦ
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02s
+#EXTINF:0,FAST SPORT HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02t
+#EXTINF:0,МАТЧ ПЛАНЕТА
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02u
+#EXTINF:0,EUROSPORT 1 HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02v
+#EXTINF:0,EUROSPORT 2 HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02w
+#EXTINF:0,Ֆիթնես ՏՎ HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02x
+#EXTINF:0,VIJU+SPORT
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02y
+#EXTINF:0,МАТЧ ФУТБОЛ 1 HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a02z
+#EXTINF:0,МАТЧ ФУТБОЛ 2 HD
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a030
+#EXTINF:0,MATCH PREMYER
+#EXTGRP:Армения test
+http://91.205.196.7:8000/play/a03l
+#EXTINF:0,cartoon_classic
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:0,detective_lam_hd HD
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/DetectiveJam_HD
+#EXTINF:0,explorers_hd HD
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/The_Explorers_HD
+#EXTINF:0,magnat HD
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/Magnat_HD
+#EXTINF:0,Scream HD
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:0,Еда
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/eda
+#EXTINF:0,romance_hd HD
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/Romance_HD
+#EXTINF:0,Старт Триумф
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/Start_Triumf_HD
+#EXTINF:0,suspense_hd HD
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/Suspense_HD
+#EXTINF:0,kinoman
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/kinoman
+#EXTINF:0,pes-i-ko
+#EXTGRP:TEST-29
+http://88.218.242.237:8001/pes-i-ko
+#EXTINF:0,vijuTV1000
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/vijuTV1000/index.m3u8
+#EXTINF:0,amedia1
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/amedia1/index.m3u8
+#EXTINF:0,amedia2
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/amedia2/index.m3u8
+#EXTINF:0,black
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/black/index.m3u8
+#EXTINF:0,red
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/red/index.m3u8
+#EXTINF:0,cinema
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/cinema/index.m3u8
+#EXTINF:0,mirseriala
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/mirseriala/index.m3u8
+#EXTINF:0,Золотая коллекция
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/mosfilm/index.m3u8
+#EXTINF:0,oxotaribalka
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/oxotaribalka/index.m3u8
+#EXTINF:0,karusel
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/karusel/index.m3u8
+#EXTINF:0,piatnica
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/piatnica/index.m3u8
+#EXTINF:0,planeta
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/planeta/index.m3u8
+#EXTINF:0,Romanantika
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/rusroman/index.m3u8
+#EXTINF:0,tv21
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/tv21/index.m3u8
+#EXTINF:0,KHL
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/khl/index.m3u8
+#EXTINF:0,setanta2 🇬🇪
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:0,setanta3
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:0,sts
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/sts/index.m3u8
+#EXTINF:0,tiji
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/tiji/index.m3u8
+#EXTINF:0,mult
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/mult/index.m3u8
+#EXTINF:0,Зоопарк
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/zoo/index.m3u8
+#EXTINF:0,cnn EN
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/cnn/index.m3u8
+#EXTINF:0,dw EN
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/dw/index.m3u8
+#EXTINF:0,Euronews EN
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/Euronews/index.m3u8
+#EXTINF:0,eurosport1 EN
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/eurosport1/index.m3u8
+#EXTINF:0,france24
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/france24/index.m3u8
+#EXTINF:0,imedi GEO
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/imedi/index.m3u8
+#EXTINF:0,rustavi2 GEO
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/rustavi2/index.m3u8
+#EXTINF:0,vijuhistory
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/vijuhistory/index.m3u8
+#EXTINF:0,vijunature
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/vijunature/index.m3u8
+#EXTINF:0,tvpirveli
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/tvpirveli/index.m3u8
+#EXTINF:0,postv GEO
+#EXTGRP:ТЕСТ-04-11
+http://85.117.37.43/postv/index.m3u8
+#EXTINF:0,tv25 🇬🇪
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/tv25/index.m3u8
+#EXTINF:0,silkuniversal 🇬🇪
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/silkuniversal/index.m3u8
+#EXTINF:0,gds 🇬🇪
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/gds/index.m3u8
+#EXTINF:0,fashion
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/fashion/index.m3u8
+#EXTINF:0,arirang
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/arirang/index.m3u8
+#EXTINF:0,bbc
+#EXTGRP:ТЕСТ-04-11
+http://85.117.61.84/bbc/index.m3u8
+#EXTINF:0,ANTENNA Кино 2000-х
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:0,ANTENNA Кино 70-х
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:0,ANTENNA Кино 80-х
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:0,ANTENNA Аморал
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:0,ANTENNA Аниме
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:0,ANTENNA Боевые искусства
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:0,ANTENNA Детективы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:0,ANTENNA Детское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:0,ANTENNA Для всей семьи
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:0,ANTENNA Эпосы и легенды
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:0,ещё Сваты
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/eshe-svaty/index.m3u8
+#EXTINF:0,ANTENNA Фэнтези
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:0,ANTENNA Голливудская классика
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:0,ANTENNA История
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:0,ANTENNA Фильмы-катастрофы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:0,ANTENNA Китай и Гонконг
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:0,ANTENNA Комедии
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:0,ANTENNA Комедийные боевики
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:0,ANTENNA Комедии ужасов
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:0,ANTENNA Корейское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:0,ANTENNA Криминал
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:0,ANTENNA Мафия и гангстеры
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:0,ANTENNA Монстры и зомби
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:0,ANTENNA Мультфильмы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:0,ANTENNA Немецкое кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:0,ANTENNA Нуар
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:0,ANTENNA Новинки
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:0,ANTENNA Новогоднее кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:0,ANTENNA Ограбления
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:0,ANTENNA Подростковое кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:0,ANTENNA Приключения
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:0,ANTENNA Ретро-фантастика
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:0,ANTENNA Ретро
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/retro-kino/index.m3u8
+#EXTINF:0,ANTENNA Романтические комедии
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:0,ANTENNA Российское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:0,ANTENNA Российские комедии
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:0,ANTENNA Семейные комедии
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:0,ANTENNA Шпионское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:0,ANTENNA Скандинавское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/skandinavskoe/index.m3u8
+#EXTINF:0,ANTENNA Сказки
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:0,ANTENNA Советские детективы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:0,ANTENNA Супергерои
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/supergeroi/index.m3u8
+#EXTINF:0,ANTENNA Турецкое кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:0,ANTENNA Тюрьма и побег
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:0,ANTENNA Ужасы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:0,ANTENNA Вестерны
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:0,ANTENNA Военные
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:0,ANTENNA Восточная Европа
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:0,ANTENNA Великая Отечественная
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:0,ANTENNA Выживание
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:0,ANTENNA Японское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:0,ANTENNA Женское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:0,ANTENNA Боевики
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:0,ANTENNA Мелодрамы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:0,ANTENNA Мюзиклы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:0,ANTENNA Советские комедии
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:0,ANTENNA Советское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:0,ANTENNA Индийское кино
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:0,ANTENNA Азиатские ужасы
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:0,ANTENNA Криминальные комедии
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:0,ANTENNA Мистика
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:0,ANTENNA По реальным событиям
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:0,ANTENNA Космос и будущее
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:0,ANTENNA Высокий рейтинг
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:0,ANTENNA Психологические триллеры
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:0,ANTENNA Про животных
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:0,ANTENNA Канада и Австралия
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:0,ANTENNA Экранизации
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:0,ANTENNA Азиатские боевики
+#EXTGRP:ANTENNA VPN
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+#EXTINF:0,КАДР Боевик
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:0,КАДР Детектив
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+#EXTINF:0,КАДР Хиты
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:0,КАДР Малыши
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:0,КАДР Мир
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-mir/index.m3u8
+#EXTINF:0,КАДР Мульт
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-mult/index.m3u8
+#EXTINF:0,КАДР Наука
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-nauka/index.m3u8
+#EXTINF:0,КАДР Новинки
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:0,КАДР Родное
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:0,КАДР Советское
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:0,КАДР Триллер
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:0,КАДР Ужасы
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+#EXTINF:0,КАДР Военное
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8
+#EXTINF:0,КАДР Кино
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+#EXTINF:0,КАДР Комедия
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:0,КАДР Мелодрама
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+#EXTINF:0,КАДР Фантастика
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:0,КАДР Приключения
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:0,КАДР Артхаус
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:0,КАДР Культ
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:0,КАДР Аниме
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:0,КАДР Болливуд
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:0,КАДР Турция
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:0,КАДР Семья
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:0,КАДР Док
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:0,КАДР История
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:0,КАДР Природа
+#EXTGRP:КАДР VPN
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
+#EXTINF:0,Hollywood
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/94
+#EXTINF:0,Иллюзион+
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/73
+#EXTINF:0,Мужское кино
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/136
+#EXTINF:0,КИНОМИКС HD
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/67
+#EXTINF:0,КИНОКОМЕДИЯ
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/113
+#EXTINF:0,.Red
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/111
+#EXTINF:0,.Black
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/123
+#EXTINF:0,КИНЕКО
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/115
+#EXTINF:0,Amedia 2
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/128
+#EXTINF:0,Vip Serial HD
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/68
+#EXTINF:0,ИНДИЙСКОЕ КИНО
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/85
+#EXTINF:0,Bollywood HD
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/71
+#EXTINF:0,ХИТ
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/54
+#EXTINF:0,Родное Кино
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/33
+#EXTINF:0,Новое Кино
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/34
+#EXTINF:0,Дом Кино
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/36
+#EXTINF:0,Бестселлер
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/44
+#EXTINF:0,Детектив
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/45
+#EXTINF:0,Роман
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/43
+#EXTINF:0,Любимое Кино
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/129
+#EXTINF:0,Авто Плюс
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/133
+#EXTINF:0,365 Дней
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/135
+#EXTINF:0,ЧЕ!
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/82
+#EXTINF:0,RTG TV
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/104
+#EXTINF:0,Big planet
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/87
+#EXTINF:0,viju+ Planet
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/98
+#EXTINF:0,viju+ Planet HD
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/116
+#EXTINF:0,viju+ Planet HD р
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/31
+#EXTINF:0,viju History
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/40
+#EXTINF:0,viju NATURE
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/59
+#EXTINF:0,Усадьба
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/188
+#EXTINF:0,Cartoon Classic
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/142
+#EXTINF:0,Fashion TV HD
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/144
+#EXTINF:0,ДОКТОР
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/122
+#EXTINF:0,ЖИВИ!
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/55
+#EXTINF:0,Зоопарк
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/145
+#EXTINF:0,ДИКАЯ охота и рыбалка
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/80
+#EXTINF:0,Da Vinci
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/77
+#EXTINF:0,FAN Ексклюзив
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/141
+#EXTINF:0,Бобёр
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/39
+#EXTINF:0,Мультиландия
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/69
+#EXTINF:0,Солнце
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/42
+#EXTINF:0,Trasesport stars
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/63
+#EXTINF:0,Extreme Sports
+#EXTGRP:Инт-тв VPN
+http://176.113.48.221:8986/27
+#EXTINF:0,viju TV1000 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8048/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju TV1000 action HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8049/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju TV1000 русское HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8050/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju TV1000 новелла HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8973/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju+ Premiere HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8119/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju+ Megahit HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8109/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju+ Comedy HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8108/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,viju+ Serial HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9222/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,ПОБЕДА
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8391/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Мосфильм. Золотая коллекция
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8707/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Советская киноклассика HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9461/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Наше HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8059/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,НАШЕ НОВОЕ КИНО
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8044/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Наше Мужское HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8740/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Русский роман
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8010/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Русский Экстрим
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8026/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Русский Иллюзион
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8132/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Русский детектив
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8161/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Русский бестселлер
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8162/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Красная Линия
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8390/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОХИТ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8039/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОМИКС
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8040/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОСВИДАНИЕ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8041/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОКОМЕДИЯ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8042/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОСЕРИЯ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8043/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОСЕМЬЯ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8047/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОПРЕМЬЕРА
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8199/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОУЖАС
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8357/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,ИНДИЙСКОЕ КИНО
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8038/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,МУЖСКОЕ КИНО
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8070/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,РОДНОЕ КИНО
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8096/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Дом Кино
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8136/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Дом Кино Премиум HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8313/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Кинопоказ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8139/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Наш Кинопоказ HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9489/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Классика Кино
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9487/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,НСТ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8165/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Кино ТВ
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8207/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Еврокино
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8034/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Иллюзион+
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8134/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,.sci-fi
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8115/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,.black
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8663/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,.red
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8653/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,.red HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8929/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FX
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8051/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FX HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8168/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FX Life
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8052/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Любимое HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8310/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Любимое кино HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8946/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Лавстори HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8970/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Про Любовь HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8940/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Романтичное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8948/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Страшное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8198/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Премиальное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8028/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Душевное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8296/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Шокирующее HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8322/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Остросюжетное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8184/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Комедийное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8323/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,САПФИР HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8169/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,START Air HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8398/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,START World HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8402/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Феникс+ Кино
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8412/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Индия
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8155/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,AMEDIA 1
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8035/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,AMEDIA 1 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8204/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,AMEDIA 2 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8927/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,AMEDIA Premium HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8215/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,AMEDIA Hit HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8159/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Hollywood HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8651/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Bollywood HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8240/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,SHOT TV
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8358/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Мир сериала HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8662/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FAN HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8386/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FilmBox + ONE
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8938/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FilmBox + festival HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8661/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Star Cinema HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8935/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Star Family HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8936/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,TV XXI
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8213/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Комедия
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8648/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Камеди HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8942/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНЕКО
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8370/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНЕКО HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8944/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,KIONХИТ HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8966/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,KinoLiving
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8148/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,FlixSnip
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8928/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Scream HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8932/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Дорама HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8937/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Блокбастер HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8939/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Хит HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8941/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Sumiko HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8968/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Suspense HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8971/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Trash HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8945/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,VHS-ка HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8962/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Plan B HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8947/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,DetectiveJam
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8963/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,КИНОКУЛЬТ HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9469/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Cinema HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8949/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8952/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan MiniSeries HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8961/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan TOP HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8959/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Marvel HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8951/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Ужасы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8960/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Триллер HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8954/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Катастрофы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8957/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Premium HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8967/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Мелодрама HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8955/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Комедийные сериалы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8958/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Ментовские войны HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8802/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Криминальные Сериалы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8772/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Расследование авиакатастроф HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8826/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Дубляж СССР HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9498/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan СССР HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9121/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan ПёС + ЛИХАЧ HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8824/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Лесник HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8767/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Фитнес HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8771/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan VHS HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8807/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Emergency Room HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8821/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,CineMan Сваты HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8825/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM NewFilm 1 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8741/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM NewFilm 2 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8742/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM NewFilm 3 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8743/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM NewFilm RU HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8706/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Семейный 1 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8442/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Боевик HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8745/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Ужасы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8725/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Love HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8328/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Комедия HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8708/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Фантастика HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8631/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Триллер HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8778/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Ужастик HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8325/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Фобия HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8994/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Драма HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8634/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Катастрофа HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8746/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Вестерн HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8619/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Грайндхаус HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8621/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Криминал HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8624/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Супергерои HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8710/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Синематограф HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8627/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Нуар HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8733/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Затмение HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8685/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Погружение HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8799/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Киберпанк HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8545/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Кинофестиваль HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8658/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Translation HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8633/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Стивен Кинг HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8629/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM UFO HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8410/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Скорость HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8916/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Спорт HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8652/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Кунг-Фу HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8559/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Крутые 90-е HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8547/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM OldSchool HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8644/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Celebrity HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8991/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Ситком HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8628/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Ситком 2.0 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8623/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Агата Кристи HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8618/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Воронины HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8620/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Сваты HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8893/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Полицейский с Рублёвки HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8626/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM 007 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8327/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Classic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8632/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Ужасы Classic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8630/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Комедия Classic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8789/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Боевик Classic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8411/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM USSR Комедия HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8744/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM USSR Драма HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8894/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM USSR Детектив HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8656/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM USSR Сказки HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8616/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM USSR 1941-1945 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8614/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM USSR Приключения HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8615/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Приключения HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8779/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MM Мифология HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8625/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MS CRIME HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8637/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MS PRISONS HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8638/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,MS YOUNG BLOOD HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8642/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Короткие истории HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8568/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Улика HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8569/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Паранормальное HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8489/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Остров HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8534/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Голые и cмешные HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8570/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Психо HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8483/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Сериалы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8533/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Выживание HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8571/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Детектив HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8573/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine Невский HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8501/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,GoldLine VHS HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9492/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU MEDIA HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8886/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8475/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8883/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere 1 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8468/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere 1 HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8870/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere 2 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8473/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere 2 HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8872/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere 3 HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8474/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Premiere 3 HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8873/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Action HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8481/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Action HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8876/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Marvel HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8476/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Marvel HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8882/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Comedy HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8477/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Comedy HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8878/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Fantastic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8478/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Fantastic HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8879/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU FilMystic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8479/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU FilMystic HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8880/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Russian HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8480/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Cosmo HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8975/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Cinema+ HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8892/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Cinema HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8891/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Kinorating HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8455/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Fantasy HDR
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8875/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Catastrophe HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8877/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Сваты HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8889/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU History HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8881/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Romantic HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8884/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Criminal HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8890/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Stars HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8885/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU TruMotion HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8977/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Survival HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8912/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Reality HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8910/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU Russia 90s HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8980/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BCU VHS HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8908/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Franchise HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8982/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Hybrid HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8983/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Gangster HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8985/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Oscar HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8986/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Spy HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8354/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Anime HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8984/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Memory HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8987/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Serial HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8989/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Cyber HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8419/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Apocalypse HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8441/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Zombie HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8418/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Fantasy HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8430/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Mayday HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8434/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Western HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8417/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,BOX Ghost HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/8428/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Марвел сериалы HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9073/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Бумажный дом HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9052/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Время HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9054/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Герой HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9055/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Доктор HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9058/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Комедия HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9063/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Космос HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9064/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Новинки HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9077/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Сваты HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9080/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Марвел vs DC HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9071/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Kernel TV Счастливого нового года HD
+#EXTGRP:Киноканалы-test-2
+https://live.uspeh.my/9084/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:0,Big Planet
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/0A5F1H2ScVUyC0wQ.m3u8
+#EXTINF:0,Живая природа
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/cQATyJ8aeGhwyuST.m3u8
+#EXTINF:0,Viju+ Planet
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/vL0ogbPiKB_xRadF.m3u8
+#EXTINF:0,Animal Planet
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
+#EXTINF:0,Большая азия
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/W6PF30Kb3sCQkSXl.m3u8
+#EXTINF:0,Terra
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/cliK2l8GyMqv1zp7.m3u8
+#EXTINF:0,Приключения HD
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/A7xk9BdLY_vxj4_H.m3u8
+#EXTINF:0,H2
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/Mrupz_ZXDxg7Uly4.m3u8
+#EXTINF:0,Investigation Discovery
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/o2cIkL-GmTgbm4Xq.m3u8
+#EXTINF:0,Discovery Channel
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/gTmafoL1ICE4TdJH.m3u8
+#EXTINF:0,Travel Channel
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/IFhbXNzuU_cN8dtp.m3u8
+#EXTINF:0,Animal Planet
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
+#EXTINF:0,National Geographic
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/v3znGluDKYie_PTb.m3u8
+#EXTINF:0,Nat Geo Wild
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/9eD7ZRiubLh1wmIE.m3u8
+#EXTINF:0,Viasat Nature
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/dkX6l5d65ugNAdRB.m3u8
+#EXTINF:0,Орел і решка
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/-bc4aMuasibFzK1Y.m3u8
+#EXTINF:0,Мир наизнанку
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/ab-CgzO9cXgr3FUQ.m3u8
+#EXTINF:0,Detective Jam
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/p-cqWk86rLVF17B2.m3u8
+#EXTINF:0,FamilyJam
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/NXV3lf360dKhkUN1.m3u8
+#EXTINF:0,Про любовь
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/puwUgL7zA2qxHdNU.m3u8
+#EXTINF:0,Криминальное
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/gI1vV_BlyDNHvLpO.m3u8
+#EXTINF:0,Премиальное HD
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
+#EXTINF:0,Horror TV
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/1WENY5W45hRQ8t6X.m3u8
+#EXTINF:0,Наш кинопоказ
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/74DrOlHo82iXjIqI.m3u8
+#EXTINF:0,Хит
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/uaM502q58o5fxxDV.m3u8
+#EXTINF:0,Viju TV1000 Новелла HD
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/hWqzf4W6XfDIWdcW.m3u8
+#EXTINF:0,Scream
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/TDIgMZzXZbspS6cw.m3u8
+#EXTINF:0,Viasat Kino Comedy
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/h52MYt-8srKfJFwa.m3u8
+#EXTINF:0,Trash
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/VbRatVsGlwOWFf1c.m3u8
+#EXTINF:0,Eurosport 1
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
+#EXTINF:0,Eurosport 2
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
+#EXTINF:0,Setanta Sports 1
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
+#EXTINF:0,Setanta Sports 2
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
+#EXTINF:0,Setanta Sports
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/oQS7Xwz5OB30EgdS.m3u8
+#EXTINF:0,Setanta Sports+
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/oWKLcA9Jh1E2pWT6.m3u8
+#EXTINF:0,Okko Эфир
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
+#EXTINF:0,Окко.Спорт 2
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+#EXTINF:0,Матч! Футбол 1 HD
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
+#EXTINF:0,Матч! Футбол 2 HD
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
+#EXTINF:0,Матч! Футбол 3 HD
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
+#EXTINF:0,Матч! Арена
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
+#EXTINF:0,Матч! Страна
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/Q4_YkTfCeHt6JZ3s.m3u8
+#EXTINF:0,Матч! Планета
+#EXTGRP:Antenna TV
+https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
+#EXTINF:0,7 Канал
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/7_kanal/0.m3u8
+#EXTINF:0,УТРК Баластан [KG]
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
+#EXTINF:0,УТРК Музыка [KG]
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
+#EXTINF:0,УТРК Маданият [KG]
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
+#EXTINF:0,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый [KG]
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:0,q_auto/v1790270567/pcib0mid4sbk0x6lqook.png",АЛА-ТОО 24
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/alatoo24/chunklist_w1210136565.m3u8
+#EXTINF:0,Tv 15
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/tv_15/0.m3u8
+#EXTINF:0,q_auto/v1783090383/ta9knwgz0vaci5npru8z.png",CineMax
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/68hyrm08nq/playlist.m3u8
+#EXTINF:0,q_auto/v1775720265/mghgj3aebsqirffzehes.jpg",Region Tv
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/regiontv/4.m3u8
+#EXTINF:0,XPTV
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/xptv/xptv1.m3u8
+#EXTINF:0,q_auto/v1791637174/tpgcvk1nrjhqenjhobn1.png",Ош ТВ
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/osh_tv/0.m3u8
+#EXTINF:0,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/yutc/index.m3u8
+#EXTINF:0,q_auto/v1784473423/hit6vt3lr96yu6mrt53v.png",TRT World
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/vnojtz0nfd/playlist.m3u8
+#EXTINF:0,DW News
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/1vbl08oct2/index.m3u8
+#EXTINF:0,q_auto/v1784477298/ruvrjdth6dgrn3l2k0ap.svg",TRT Haber
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/4y8tli9oj3/master.m3u8
+#EXTINF:0,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
+#EXTGRP:Saima Telecom VPN
+https://kgtv.online/live/c7rd14cojp/master.m3u8
